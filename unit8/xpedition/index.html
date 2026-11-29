@@ -2737,7 +2737,7 @@ const LEVELS = {
       L.gate(150, 13, B, 1);
       L.enemy('hopper', 156, 13); L.coins(154, 10, 4);
       L.buzz(162, 9, 2);
-      L.coinArc(168, 173, 11);
+      L.coinArc(170, 175, 10);
       // 5. the bramble field: crumbling leaves over thorns
       L.ground(171, 213, G);
       L.spikes(173, 195, G - 1);
@@ -3390,8 +3390,8 @@ function askCrystal(e) {
     onBack() { e.cool = 120; } });
 }
 const Q = {};
-const KEYPADS = { num: [MINUS, '.', '/'], point: ['(', ')', ',', MINUS], expr: ['x', 'x²', '(', ')', MINUS], line: ['y', '=', 'x', '/', '(', ')', MINUS], fac: ['x', 'x²', '(', ')', MINUS], pair: [',', MINUS] };
-const PLACE = { num: 'Your answer, e.g. 4 or −3', point: 'e.g. (4, −2)', expr: 'e.g. x² + 5x + 6', line: 'e.g. y = 2x − 3  or  y = 1/2x + 4', fac: 'e.g. 3(x + 4)  or  (x + 2)(x − 5)', pair: 'Two numbers, e.g. 3, 4' };
+const KEYPADS = { num: [MINUS, '.', '/'], rad: ['√', MINUS, '.'], point: ['(', ')', ',', MINUS], expr: ['x', 'x²', '(', ')', MINUS], line: ['y', '=', 'x', '/', '(', ')', MINUS], fac: ['x', 'x²', '(', ')', MINUS], pair: [',', MINUS] };
+const PLACE = { num: 'Your answer, e.g. 4 or −3', rad: 'e.g. √53, 5√2 or 7.28', point: 'e.g. (4, −2)', expr: 'e.g. x² + 5x + 6', line: 'e.g. y = 2x − 3  or  y = 1/2x + 4', fac: 'e.g. 3(x + 4)  or  (x + 2)(x − 5)', pair: 'Two numbers, e.g. 3, 4' };
 function openQuestion(cfg) {
   Q.skill = Array.isArray(cfg.skill) ? pick(cfg.skill) : cfg.skill;
   const sk = SKILLS[Q.skill]; Q.cfg = cfg; Q.firstTry = true;
@@ -3425,7 +3425,7 @@ function newQuestion() {
     $('#qmc').querySelectorAll('.mcb').forEach(b => b.onclick = () => { if (submitAnswer(+b.dataset.i) === false) b.disabled = true; });
     setTimeout(() => $('#qmc .mcb').focus(), 30);
   } else {
-    const pk = q.line ? 'line' : q.factored ? 'fac' : q.type; inp.placeholder = PLACE[pk] || '';
+    const pk = q.line ? 'line' : q.factored ? 'fac' : q.radical ? 'rad' : q.type; inp.placeholder = PLACE[pk] || '';
     $('#qk').innerHTML = (KEYPADS[pk] || []).map(k => `<button class="key" type="button" data-k="${esc(k)}">${esc(k)}</button>`).join('');
     $('#qk').querySelectorAll('.key').forEach(b => b.onclick = () => { const ins = b.dataset.k === MINUS ? '-' : b.dataset.k; const s = inp.selectionStart ?? inp.value.length, e2 = inp.selectionEnd ?? s; inp.value = inp.value.slice(0, s) + ins + inp.value.slice(e2); inp.focus(); inp.setSelectionRange(s + ins.length, s + ins.length); });
     inp.oninput = q.type === 'expr' ? () => prettyPow(inp) : null;
@@ -3809,7 +3809,17 @@ function renderMap() {
 }
 
 // ---------- main loop
+// Draw at the screen's real resolution: the game works in 400x224 logical pixels, but the canvas
+// backing store is an integer multiple of that, so text and pixel art stay sharp when scaled up.
+let SCALE = 0;
+function fitCanvas() {
+  const r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  const s = Math.max(1, Math.min(8, Math.ceil(((r.width || VW) * dpr) / VW)));
+  if (s !== SCALE) { SCALE = s; cv.width = VW * s; cv.height = VH * s; }
+  ctx.setTransform(s, 0, 0, s, 0, 0); ctx.imageSmoothingEnabled = false;
+}
 function render() {
+  fitCanvas();
   if (mode === 'play') renderPlay(); else if (mode === 'map') renderMap(); else renderTitle();
   if (toast) { const w = toast.t.length * 8 + 16; box((VW - w) / 2, VH / 2 - 10, w, 18, '#2a1f3a', '#ff8a3d'); txt(toast.t, VW / 2, VH / 2 - 5, '#ffe9d4', 'center'); if (--toast.life <= 0) toast = null; }
   document.getElementById('touch').classList.toggle('hidden', !(settings.touch && mode === 'play' && !UI.children.length));
