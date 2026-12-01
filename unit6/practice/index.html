@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Unit 6 Practice: quadratic functions, factoring, roots, the vertex and word problems for Grade 10 math.">
+<meta name="robots" content="noindex">
+<title>Unit 6 Practice</title>
+<style>@font-face{font-family:"Atkinson Hyperlegible";src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Atkinson Hyperlegible";src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff) format("woff");font-weight:700;font-style:normal;font-display:swap}@font-face{font-family:"Atkinson Hyperlegible";src:url(../fonts/atkinson-hyperlegible-latin-400-italic.woff) format("woff");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Kalam";src:url(../fonts/kalam-latin-400-normal.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Kalam";src:url(../fonts/kalam-latin-700-normal.woff) format("woff");font-weight:700;font-style:normal;font-display:swap}html,body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+<style>
+/* Layout: one centred column on graph paper: controls, then a single question card (text, figure, answer), then the worked steps in "blue pen". Same look as the Unit 1–5 practice pages. */
+:root{
+  --paper:#f7f9fc; --grid:rgba(40,88,170,.075); --card:#ffffff; --line:#d6dde8;
+  --ink:#15233b; --muted:#56637a; --pen:#1f4fb0; --pen-soft:#e7eefb; --pen-ink:#ffffff;
+  --good:#17703f; --good-soft:#e2f3e9; --bad:#b0302a; --bad-soft:#fbe8e6; --hl:#fff0a0; --hl-ink:#3d3300;
+  --f-body:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --f-pen:"Kalam", "Comic Sans MS", "Segoe Print", cursive;
+  --r:10px;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#0f141c; --grid:rgba(140,170,225,.06); --card:#161e2a; --line:#2a3546;
+  --ink:#e5ebf4; --muted:#9ba8bc; --pen:#8db0ff; --pen-soft:#1c2a45; --pen-ink:#0f141c;
+  --good:#6fd39a; --good-soft:#14301f; --bad:#ff8f86; --bad-soft:#3a1b19; --hl:#4a4113; --hl-ink:#fff3b8; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --paper:#0f141c; --grid:rgba(140,170,225,.06); --card:#161e2a; --line:#2a3546;
+  --ink:#e5ebf4; --muted:#9ba8bc; --pen:#8db0ff; --pen-soft:#1c2a45; --pen-ink:#0f141c;
+  --good:#6fd39a; --good-soft:#14301f; --bad:#ff8f86; --bad-soft:#3a1b19; --hl:#4a4113; --hl-ink:#fff3b8; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding-inline:16px;padding-block:28px 56px;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px}
+h1{font-size:1.9rem;line-height:1.15;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1 .pen{font-family:var(--f-pen);color:var(--pen);font-weight:700}
+.lede{margin:4px 0 0;color:var(--muted);max-width:52ch}
+.score{display:flex;gap:14px;font-variant-numeric:tabular-nums;color:var(--muted);font-size:.92rem}
+.score b{color:var(--ink);font-size:1.15rem}
+.controls{display:flex;flex-direction:column;gap:10px}
+.label{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin-bottom:4px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:inherit;font-size:.95rem;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:7px 13px;border-radius:999px;cursor:pointer}
+.seg button small{color:var(--muted);font-size:.78rem;margin-left:4px}
+.seg button[aria-pressed="true"]{background:var(--pen);border-color:var(--pen);color:var(--pen-ink)}
+.seg button[aria-pressed="true"] small{color:inherit;opacity:.8}
+.levelnote{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:22px clamp(16px,4vw,28px);display:flex;flex-direction:column;gap:16px}
+.qtop{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.qtag{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--pen)}
+.rule{font-size:.9rem;color:var(--muted)}
+.prompt{font-size:1.05rem;display:flex;flex-direction:column;gap:8px}
+.prompt p{margin:0}
+.prompt .hl{font-weight:700;background:linear-gradient(transparent 58%,var(--hl) 58%);padding-inline:1px}
+.big{font-size:1.45rem;font-weight:700;font-variant-numeric:tabular-nums}
+.figwrap{display:flex;flex-direction:column;gap:4px}
+#fig{display:block;width:100%;height:auto;border:1.5px solid var(--line);border-radius:8px;background:var(--card);touch-action:manipulation}
+#fig.click{cursor:crosshair}
+#fig:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.fignote{font-size:.85rem;color:var(--muted);margin:0}
+.answer{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-size:1.3rem;font-weight:700}
+.answer .fld{display:inline-flex;align-items:center;gap:8px;flex-wrap:nowrap}
+.answer input{font:inherit;font-weight:700;width:5.2em;padding:6px 8px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);text-align:center}
+.answer input:focus{outline:none;border-color:var(--pen);box-shadow:0 0 0 3px var(--pen-soft)}
+.answer input.ok{border-color:var(--good)} .answer input.no{border-color:var(--bad)}
+.answer .pt{font-variant-numeric:tabular-nums;color:var(--pen)}
+.answer input.wide{width:min(11em,100%);text-align:left}
+.keys{display:inline-flex;gap:6px}
+.key{font:inherit;font-weight:700;font-size:1.05rem;min-width:2.3em;padding:5px 10px;border:1.5px solid var(--pen);border-radius:8px;background:var(--pen-soft);color:var(--pen);cursor:pointer}
+.key:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.preview{flex-basis:100%;margin:0;font-size:.95rem;font-weight:400;color:var(--muted)}
+.preview b{color:var(--pen)}
+.choices{display:flex;flex-direction:column;gap:8px;width:100%;font-size:1.15rem}
+.opt{font:inherit;font-weight:700;text-align:left;padding:9px 14px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);cursor:pointer;display:flex;gap:10px;align-items:center}
+.opt .key{font-size:.8rem;color:var(--muted);min-width:1.2em}
+.opt:hover{border-color:var(--pen)}
+.opt[aria-checked="true"]{border-color:var(--pen);box-shadow:0 0 0 3px var(--pen-soft)}
+.opt.ok{border-color:var(--good);background:var(--good-soft);color:var(--good)}
+.opt.no{border-color:var(--bad);color:var(--bad);text-decoration:line-through;opacity:.7;cursor:default}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{font:inherit;font-weight:700;font-size:.98rem;padding:9px 16px;border-radius:8px;border:1.5px solid var(--pen);background:var(--card);color:var(--pen);cursor:pointer}
+.btn.primary{background:var(--pen);color:var(--pen-ink)}
+.btn.quiet{border-color:transparent;background:transparent;text-decoration:underline;text-underline-offset:3px;padding-inline:6px}
+.btn:focus-visible,.seg button:focus-visible,.opt:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.btn[disabled]{opacity:.45;cursor:default}
+.feedback{border-radius:8px;padding:12px 14px;font-size:1rem}
+.feedback.good{background:var(--good-soft);color:var(--good)}
+.feedback.bad{background:var(--bad-soft);color:var(--bad)}
+.feedback.hint{background:var(--hl);color:var(--hl-ink)}
+.feedback strong{display:block;margin-bottom:2px}
+.steps{border-top:1.5px dashed var(--line);padding-top:14px}
+.steps h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
+.steps ol{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:8px}
+.steps li::marker{color:var(--muted);font-size:.9rem}
+.why{display:block;font-size:.9rem;color:var(--muted)}
+.work{display:block;font-family:var(--f-pen);color:var(--pen);font-size:1.3rem;line-height:1.35;overflow-x:auto}
+.work.final{display:inline;background:linear-gradient(transparent 55%,var(--hl) 55%);padding-inline:2px}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.8em;line-height:1.05;text-align:center;margin:0 .1em}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 .15em}
+table.tbl,table.box{border-collapse:collapse;margin:4px 0;font-variant-numeric:tabular-nums}
+table.tbl th{font-family:var(--f-body);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;text-align:left;padding:0 18px 2px 0}
+table.tbl td{padding:0 18px 0 0}
+table.box td{padding:4px 14px;text-align:center}
+table.box tr:first-child td{border-bottom:2px solid var(--pen)}
+table.box td:first-child{border-right:2px solid var(--pen)}
+.yellow{color:var(--pen);font-weight:700;margin-right:2px}
+footer{font-size:.85rem;color:var(--muted)}
+@media (max-width:480px){h1{font-size:1.55rem}.big{font-size:1.25rem}.answer{font-size:1.15rem}.answer input{width:4.4em}.choices{font-size:1.05rem}}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.card{min-width:0}
+.answer input{width:4.6em}
+.answer .pre{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.note{font-family:var(--f-body);font-size:.85rem;color:var(--muted)}
+.eqs{display:flex;flex-direction:column;gap:2px}
+[hidden]{display:none!important}
+/* Unit 6 additions: box method tables, typed expressions, sketches */
+table.bx{border-collapse:collapse;margin:6px 0;font-family:var(--f-pen);font-size:1.15rem;color:var(--pen)}
+table.bx td{min-width:3.1em;height:1.9em;padding:2px 10px;text-align:center;border:1.5px dashed var(--line)}
+table.bx tr:first-child td{border-top:0;border-bottom:2px solid var(--pen)}
+table.bx td:first-child{border-left:0;border-right:2px solid var(--pen)}
+table.bx tr:first-child td:first-child{border:0;border-right:2px solid var(--pen);border-bottom:2px solid var(--pen)}
+table.bx tr:last-child td{border-bottom:0}table.bx td:last-child{border-right:0}
+table.bx td.lb{font-weight:700;color:var(--ink)}
+table.bx td.sp{background:var(--hl);color:var(--hl-ink);border-radius:6px}
+table.bx td.cn{background:var(--hl);color:var(--hl-ink);font-weight:700}
+.ma{font-family:var(--f-pen)}
+.purple{display:inline-block;margin-left:10px;font-family:var(--f-pen);color:#7a3cc4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .purple{color:#c9a2ff}}
+:root[data-theme="dark"] .purple{color:#c9a2ff}
+.answer input.expr{width:min(14em,100%);text-align:left;font-variant-numeric:normal}
+#svgfig{border:1.5px solid var(--line);border-radius:8px;background:var(--card);padding:6px;display:flex;justify-content:center}
+#svgfig svg{max-width:100%;height:auto}
+.sv-t{fill:var(--ink);font:700 15px var(--f-body)}.sv-p{fill:var(--pen)}.sv-s{font-size:13px;font-weight:400;fill:var(--muted)}
+.sv-l{stroke:var(--pen);stroke-width:2.5;fill:none}.sv-f{fill:var(--pen-soft);stroke:var(--pen);stroke-width:2.5}.sv-f2{fill:var(--pen-soft)}
+.sv-in{fill:var(--card);stroke:var(--ink);stroke-width:1.5}.sv-dash{stroke-dasharray:6 5;fill:none}
+.sv-cut{fill:var(--card);stroke:var(--muted);stroke-width:1.5;stroke-dasharray:4 3}
+.sv-d{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:4 4}.sv-w{stroke:var(--ink);stroke-width:5}
+.sv-ax{stroke:var(--muted);stroke-width:1.5}.sv-dot{fill:var(--ink)}
+.sv-truck{fill:var(--line);stroke:var(--ink);stroke-width:1.5;opacity:.85}
+table.tbl{margin-top:4px}table.tbl td{font-weight:700}
+.big{line-height:1.4}
+.answer .pre{white-space:nowrap;flex:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Unit 6 <span class="pen">Quadratic Functions</span></h1>
+      <p class="lede">Pick a skill and a level. Answer the question and press Check. If you get it wrong, try the hint, then the full steps.</p>
+    </div>
+    <div class="score" aria-live="polite">
+      <span><b id="sFirst">0</b> first try</span>
+      <span><b id="sDone">0</b> done</span>
+      <span><b id="sStreak">0</b> streak</span>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="Choose practice">
+    <div>
+      <div class="label" id="skillLbl">Skill</div>
+      <div class="seg" id="skills" role="group" aria-labelledby="skillLbl">
+        <button data-skill="l1">Factoring with a &ne; 1 <small>L1</small></button>
+        <button data-skill="l2">Solving for roots <small>L2</small></button>
+        <button data-skill="l3">Intercepts &amp; roots <small>L3</small></button>
+        <button data-skill="l4">Vertex by symmetry <small>L4</small></button>
+        <button data-skill="l5">Completing the square <small>L5</small></button>
+        <button data-skill="l6">Height &amp; time <small>L6</small></button>
+        <button data-skill="l7">Geometry problems <small>L7</small></button>
+        <button data-skill="l8">Optimization <small>L8</small></button>
+        <button data-skill="l9">Modelling <small>L9</small></button>
+        <button data-skill="l10">Mixed problems <small>L10</small></button>
+        <button data-skill="mixed">Mixed review</button>
+      </div>
+    </div>
+    <div>
+      <div class="label" id="levelLbl">Level</div>
+      <div class="seg" id="levels" role="group" aria-labelledby="levelLbl">
+        <button data-level="0">Support</button>
+        <button data-level="1">On track</button>
+        <button data-level="2">Challenge</button>
+      </div>
+      <p class="levelnote" id="levelNote"></p>
+    </div>
+  </section>
+
+  <main class="card" id="card">
+    <div class="qtop"><span class="qtag" id="qtag"></span><span class="rule" id="rule"></span></div>
+    <div class="prompt" id="prompt"></div>
+    <div class="figwrap" id="figwrap" hidden><canvas id="fig" aria-hidden="true"></canvas><div id="svgfig" aria-hidden="true" hidden></div><p class="sr" id="figalt"></p><p class="fignote" id="fignote" hidden></p></div>
+    <form class="answer" id="answer" autocomplete="off"></form>
+    <div class="actions">
+      <button class="btn primary" id="checkBtn" type="button">Check</button>
+      <button class="btn" id="hintBtn" type="button">Hint</button>
+      <button class="btn quiet" id="stepsBtn" type="button">Show steps</button>
+      <button class="btn" id="nextBtn" type="button">New question</button>
+    </div>
+    <div id="fb" aria-live="polite"></div>
+    <div class="steps" id="steps" hidden></div>
+  </main>
+
+  <footer>Type factored form like (2x + 1)(x − 3), with any common factor in front, like 3(2x + 1)(x + 3). Type vertex form like 3(x − 2)² − 11, using the x² button or ^2. Type fractions like 7/2 and negatives with − or -. Round decimal answers to 2 decimal places. Every question is new, so you can keep practising.</footer>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+/* =================== helpers =================== */
+const M="−",DEG="°";
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const nz=(a,b)=>{let v;do{v=ri(a,b)}while(v===0);return v};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a||1};
+const sn=n=>n<0?M+Math.abs(n):String(n);
+const RD=Math.PI/180;
+const aC=v=>Math.acos(Math.max(-1,Math.min(1,v)))/RD;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+/* rationals */
+function Q(n,d=1){if(d<0){n=-n;d=-d}const g=gcd(n,d);return{n:n/g,d:d/g}}
+const toQ=x=>typeof x==="number"?Q(x,1):x;
+const qneg=a=>{a=toQ(a);return Q(-a.n,a.d)};
+const qa=(a,b)=>{a=toQ(a);b=toQ(b);return Q(a.n*b.d+b.n*a.d,a.d*b.d)};
+const qs=(a,b)=>qa(a,qneg(b));
+const qm=(a,b)=>{a=toQ(a);b=toQ(b);return Q(a.n*b.n,a.d*b.d)};
+const qd=(a,b)=>{a=toQ(a);b=toQ(b);return Q(a.n*b.d,a.d*b.n)};
+const qv=a=>typeof a==="number"?a:a.n/a.d;
+const qint=a=>toQ(a).d===1;
+function fh(x){if(typeof x==="number"&&!Number.isInteger(x))return nf(x);x=toQ(x);if(x.d===1)return sn(x.n);return `${x.n<0?M:""}<span class="fr"><span>${Math.abs(x.n)}</span><span>${x.d}</span></span>`}
+const fa=x=>{x=toQ(x);return x.d===1?String(x.n):x.n+"/"+x.d};
+const par=x=>qv(x)<0?`(${fh(x)})`:fh(x);
+function nf(v){if(Math.abs(v-Math.round(v))<1e-9)return sn(Math.round(v));return sn(Math.round(v*100)/100)}
+function f2(v){let s=(Math.round(v*100)/100).toFixed(2);if(s==="-0.00")s="0.00";return s.replace(/^-/,M)}
+const fr=(n,d)=>`<span class="fr"><span>${n}</span><span>${d}</span></span>`;
+function cxv(c,v="x"){const val=qv(c);if(val===1)return v;if(val===-1)return M+v;return fh(c)+v}
+function lineH(m,b){const mv=qv(m),bv=qv(b);let s="y = ";
+  if(mv!==0){s+=cxv(m);if(bv>0)s+=" + "+fh(b);else if(bv<0)s+=" "+M+" "+fh(qneg(b));}else s+=fh(b);return s}
+const pt=(x,y)=>`(${fh(x)}, ${fh(y)})`;
+const P2=p=>pt(p[0],p[1]);
+function rad(n){let k=1,r=n;for(let i=Math.floor(Math.sqrt(n));i>1;i--){if(n%(i*i)===0){k=i;r=n/(i*i);break}}return{k,r}}
+const isSq=n=>Number.isInteger(Math.sqrt(n));
+function radS(n){if(isSq(n))return String(Math.sqrt(n));const {k,r}=rad(n);return k===1?`√${n}`:`${k}√${r}`}
+function radH(n){if(isSq(n))return `√${n} = ${Math.sqrt(n)}`;const {k,r}=rad(n);return k===1?`√${n}`:`√${n} = ${k}√${r}`}
+
+/* =================== Unit 6 helpers =================== */
+const PTF=(pre)=>[{pre:(pre?pre+" ":"")+"(",label:"x-coordinate"},{pre:",",post:")",label:"y-coordinate"}];
+const decQ=s=>{if(s.includes(".")){const [a,b]=s.split(".");const d=10**b.length;return Q(parseInt((a||"0")+b,10),d)}return Q(parseInt(s,10),1)};
+const qeq=(a,b)=>{a=toQ(a);b=toQ(b);return a.n===b.n&&a.d===b.d};
+const qabs=a=>qv(a)<0?qneg(a):toQ(a);
+const isHalfOrInt=x=>{x=toQ(x);return x.d===1||x.d===2};
+/* polynomial text, highest power first: cs=[a,b,c] */
+function pstr(cs,v="x"){const n=cs.length;let s="";
+  cs.forEach((c,i)=>{const p=n-1-i,val=qv(c);if(val===0)return;const ab=qabs(c);const coef=(p>0&&qv(ab)===1)?"":fh(ab);const body=coef+(p===0?"":p===1?v:v+"²");
+    s+=s===""?(val<0?M:"")+body:(val<0?" "+M+" ":" + ")+body});return s||"0"}
+function pasc(cs,v="x"){const n=cs.length;let s="";
+  cs.forEach((c,i)=>{const p=n-1-i;c=toQ(c);if(c.n===0)return;const ab=Math.abs(c.n),cf=c.d===1?String(ab):ab+"/"+c.d;const coef=(p>0&&c.d===1&&ab===1)?"":cf;const body=coef+(p===0?"":p===1?v:v+"^2");
+    s+=s===""?(c.n<0?"-":"")+body:(c.n<0?"-":"+")+body});return s||"0"}
+/* one term with its sign, for box cells and labels */
+function termS(c,p,v,plus){const val=qv(c);if(val===0)return "0";const ab=qabs(c);const coef=(p>0&&qv(ab)===1)?"":fh(ab);return (val<0?M:(plus?"+":""))+coef+(p===0?"":p===1?v:v+"²")}
+/* linear factor (p v + q) */
+function linIn(p,q,v){const a=qv(p)===1?"":qv(p)===-1?M:fh(p);if(qv(q)===0)return a+v;return `${a}${v} ${qv(q)<0?M:"+"} ${fh(qabs(q))}`}
+function linS(p,q,v){return qv(q)===0?linIn(p,q,v):`(${linIn(p,q,v)})`}
+function linA(p,q,v){const a=p===1?"":p===-1?"-":String(p);if(q===0)return a+v;return `(${a}${v}${q<0?"-":"+"}${Math.abs(q)})`}
+const gpre=g=>g===1?"":g===-1?M:sn(g);
+function factS(g,p,q,r,s,v){const f1=linS(p,q,v),f2=linS(r,s,v);if(f1===f2)return gpre(g)+f1+"²";if(qv(q)===0)return gpre(g)+f1+f2;if(qv(s)===0)return gpre(g)+f2+f1;return gpre(g)+f1+f2}
+function factA(g,p,q,r,s,v){const pre=g===1?"":g===-1?"-":String(g);const f1=linA(p,q,v),f2=linA(r,s,v);if(f1===f2)return pre+f1+"^2";return pre+f1+f2}
+/* bracket (v − h) for vertex form; h may be a fraction */
+function brV(v,h){return qv(h)===0?v:`(${v} ${qv(h)<0?"+":M} ${fh(qabs(h))})`}
+function vfS(a,h,k,v){const av=qv(a);const pre=av===1?"":av===-1?M:fh(a);const kk=qv(k);return `${pre}${brV(v,h)}²${kk===0?"":kk<0?" "+M+" "+fh(qabs(k)):" + "+fh(k)}`}
+function vfA(a,h,k,v){a=toQ(a);h=toQ(h);k=toQ(k);const fa2=x=>x.d===1?String(Math.abs(x.n)):Math.abs(x.n)+"/"+x.d;
+  const pre=a.n===a.d?"":(a.n===-a.d?"-":(a.n<0?"-":"")+fa2(a));const br=h.n===0?v:`(${v}${h.n<0?"+":"-"}${fa2(h)})`;return pre+br+"^2"+(k.n===0?"":(k.n<0?"-":"+")+fa2(k))}
+/* sub a value into a v² + b v + c, shown in brackets */
+function subS(cs,x){const n=cs.length;let s="";
+  cs.forEach((c,i)=>{const p=n-1-i,val=qv(c);if(val===0)return;const ab=qabs(c);let body;if(p===0)body=fh(ab);else{const coef=qv(ab)===1?"":fh(ab);body=`${coef}(${fh(x)})${p===2?"²":""}`}
+    s+=s===""?(val<0?M:"")+body:(val<0?" "+M+" ":" + ")+body});return s}
+const evalQ=(cs,x)=>{let r=Q(0);const n=cs.length;cs.forEach((c,i)=>{const p=n-1-i;let t=toQ(c);for(let k=0;k<p;k++)t=qm(t,x);r=qa(r,t)});return r};
+/* box method table: labels across the top and down the left */
+function boxH(top,side,cells,o={}){const td=(x,c)=>`<td${c?` class="${c}"`:""}>${x}</td>`;const sp=o.split?"sp":"",cn=o.corner?"cn":"";
+  return `<table class="bx"><tr>${td("","")}${td(top[0],"lb")}${td(top[1],"lb")}</tr><tr>${td(side[0],"lb")}${td(cells[0][0],"")}${td(cells[0][1],sp)}</tr><tr>${td(side[1],"lb")}${td(cells[1][0],sp)}${td(cells[1][1],cn)}</tr></table>`}
+const ma=(m,a,extra)=>`<span class="ma">M: ${m}&nbsp;&nbsp; A: ${a}${extra?`&nbsp;&nbsp;→ ${extra}`:""}</span>`;
+/* find the split for A v² + B v + C (A > 0), and the box labels */
+function splitBox(A,B,C){let pair=null;const P=A*C;
+  if(P===0)return null;
+  for(let d=1;d*d<=Math.abs(P);d++){if(Math.abs(P)%d)continue;for(const [m,n] of [[d,P/d],[-d,-P/d],[P/d,d],[-P/d,-d]]){if(m+n===B&&!pair)pair=[m,n]}}
+  if(!pair)return null;let [m1,m2]=pair;const sc=m=>gcd(A,m)*1000+Math.abs(m);if(sc(m2)>sc(m1))[m1,m2]=[m2,m1];
+  const p=gcd(A,m1),r=A/p,s=m1/p,q=m2/r;if(!Number.isInteger(q)||q*s!==C)return null;return{m1,m2,p,q,r,s}}
+/* the full factoring steps: GCF, M and A, box, GCF of row 1, read the labels */
+function factorSteps(a,b,c,v,lhs){
+  let g=gcd(gcd(a,b),c);if(a<0)g=-g;const A=a/g,B=b/g,C=c/g;const sp=splitBox(A,B,C);if(!sp)return null;
+  const L=lhs?lhs+" = ":"";const st=[];
+  if(g!==1)st.push([`Common factor first: take out ${sn(g)}${g<0?" (negative, because a is negative)":""}`,`${L}${gpre(g)}(${pstr([A,B,C],v)})`]);
+  const special=B===0?" (a difference of squares: A is 0)":"";
+  st.push([`M: multiply a × c. A: the numbers must add to b${special}`,ma(`(${A})(${sn(C)}) = ${sn(A*C)}`,sn(B),`${sn(sp.m1)} and ${sn(sp.m2)}`)]);
+  const cells=[[termS(A,2,v),termS(sp.m1,1,v,true)],[termS(sp.m2,1,v,true),termS(C,0,v,true)]];
+  st.push([`Put ${termS(A,2,v)} top left and ${sn(C)} bottom right. Split ${termS(B,1,v)} into ${termS(sp.m1,1,v)} and ${termS(sp.m2,1,v)}`,boxH(["",""],["",""],cells,{split:true})]);
+  st.push(["Find the GCF of row 1, then complete the table",boxH([termS(sp.r,1,v),termS(sp.s,0,v,true)],[termS(sp.p,1,v),termS(sp.q,0,v,true)],cells,{split:true})]);
+  st.push(["Read the factors from the labels",`${L}${factS(g,sp.p,sp.q,sp.r,sp.s,v)}`]);
+  return{steps:st,g,A,B,C,...sp,roots:[Q(-sp.q,sp.p),Q(-sp.s,sp.r)]}}
+/* solve the two factors */
+function solveLin(p,q,v){if(q===0)return `${v} = 0`;if(p===1)return `${v} ${q<0?M:"+"} ${Math.abs(q)} = 0 → ${v} = ${sn(-q)}`;return `${p}${v} ${q<0?M:"+"} ${Math.abs(q)} = 0 → ${p}${v} = ${sn(-q)} → ${v} = ${fh(Q(-q,p))}`}
+function zeroSteps(F,v){return[["Set each factor equal to 0 (if A × B = 0, then A = 0 or B = 0)",`${linIn(F.p,F.q,v)} = 0 &nbsp; or &nbsp; ${linIn(F.r,F.s,v)} = 0`],
+  ["Solve each one",`${solveLin(F.p,F.q,v)}<br>${solveLin(F.r,F.s,v)}`]]}
+/* random factorable (p v + q)(r v + s) with primitive brackets */
+function randFact(o){
+  for(let t=0;t<5000;t++){
+    const p=pick(o.ps),r=pick(o.rs||o.ps);const q=o.pos?ri(1,o.qmax):nz(-o.qmax,o.qmax),s=o.pos?ri(1,o.qmax):nz(-o.qmax,o.qmax);
+    if(gcd(p,q)!==1||gcd(r,s)!==1)continue;const a=p*r,b=p*s+q*r,c=q*s;
+    if(o.aNot1&&a===1)continue;if(!o.allowB0&&b===0)continue;if(Math.abs(b)>(o.bmax||40)||Math.abs(c)>(o.cmax||60))continue;
+    if(o.neg&&q>0&&s>0)continue;if(p===r&&q===s&&!o.allowSq)continue;
+    if(o.ok&&!o.ok({p,q,r,s,a,b,c}))continue;
+    return{p,q,r,s,a,b,c};
+  }}
+/* ---------- typed expressions: factored form and vertex form ---------- */
+function parseExpr(str){
+  let s=String(str).toLowerCase().replace(/[−–—]/g,"-").replace(/\s+/g,"").replace(/[×·*]/g,"").replace(/²/g,"^2").replace(/\[/g,"(").replace(/\]/g,")");
+  s=s.replace(/^[a-z](\([a-z]\))?=/,"");
+  if(!s)return null;let i=0;
+  const num=()=>{const m=s.slice(i).match(/^(\d+(\.\d+)?|\.\d+)/);if(!m)throw 0;i+=m[0].length;let val=decQ(m[0]);
+    if(s[i]==="/"){const m2=s.slice(i+1).match(/^(\d+(\.\d+)?|\.\d+)/);if(!m2)throw 0;i+=1+m2[0].length;const d=decQ(m2[0]);if(d.n===0)throw 0;val=qd(val,d)}return{t:"num",q:val}};
+  const atom=()=>{const ch=s[i];if(ch==="("){i++;const e=expr();if(s[i]!==")")throw 0;i++;return{t:"br",e}}if(/[0-9.]/.test(ch))return num();if(/[a-z]/.test(ch)){i++;return{t:"var",n:ch}}throw 0};
+  const factor=()=>{let a=atom();while(s[i]==="^"){i++;const m=s.slice(i).match(/^\d/);if(!m)throw 0;i+=1;a={t:"pow",b:a,e:+m[0]}}return a};
+  const term=()=>{const fs=[];while(i<s.length&&s[i]!=="+"&&s[i]!=="-"&&s[i]!==")")fs.push(factor());if(!fs.length)throw 0;return fs};
+  const expr=()=>{const ts=[];let sg=1;if(s[i]==="+"||s[i]==="-"){sg=s[i]==="-"?-1:1;i++}ts.push({sign:sg,fs:term()});while(s[i]==="+"||s[i]==="-"){const g=s[i]==="-"?-1:1;i++;ts.push({sign:g,fs:term()})}return{t:"sum",ts}};
+  try{const e=expr();if(i!==s.length)return{bad:true};return{ast:e,src:s}}catch(err){return{bad:true}}
+}
+const P0=()=>[Q(0)];
+function padd(a,b,sg=1){const n=Math.max(a.length,b.length),r=[];for(let k=0;k<n;k++){const y=b[k]||Q(0);r.push(qa(a[k]||Q(0),sg<0?qneg(y):y))}return r}
+function pmul(a,b){const r=[];for(let x=0;x<a.length;x++)for(let y=0;y<b.length;y++)r[x+y]=qa(r[x+y]||Q(0),qm(a[x],b[y]));for(let k=0;k<r.length;k++)r[k]=r[k]||Q(0);return r}
+function ptrim(a){a=a.slice();while(a.length>1&&a[a.length-1].n===0)a.pop();return a}
+function evalNode(nd,vars){
+  if(nd.t==="num")return[nd.q];if(nd.t==="var"){vars.add(nd.n);return[Q(0),Q(1)]}if(nd.t==="br")return evalNode(nd.e,vars);
+  if(nd.t==="pow"){if(nd.e>4)throw 0;let r=[Q(1)];const b=evalNode(nd.b,vars);for(let k=0;k<nd.e;k++)r=pmul(r,b);return r}
+  let tot=P0();for(const t of nd.ts){let pr=[Q(1)];for(const f of t.fs)pr=pmul(pr,evalNode(f,vars));tot=padd(tot,pr,t.sign)}return tot}
+const peq=(a,b)=>{a=ptrim(a);b=ptrim(b);return a.length===b.length&&a.every((x,k)=>qeq(x,b[k]))};
+const linOf=nd=>{/* bracket → [c0,c1] if linear in one variable */const vs=new Set();let P;try{P=ptrim(evalNode(nd,vs))}catch(e){return null}if(P.length!==2||P[1].n===0)return null;return P};
+function factInfo(ast){
+  if(ast.ts.length!==1)return{ok:false,issue:"notfact"};let lin=0,bad=null;
+  for(const f of ast.ts[0].fs){
+    if(f.t==="num")continue;if(f.t==="var"){lin++;continue}
+    const base=f.t==="pow"?f.b:f,times=f.t==="pow"?f.e:1;
+    if(base.t==="var"){lin+=times;continue}
+    if(base.t!=="br")return{ok:false,issue:"notfact"};
+    const L=linOf(base.e);if(!L)return{ok:false,issue:"notfact"};lin+=times;
+    if(L[0].d!==1||L[1].d!==1){bad=bad||{issue:"frac"};continue}
+    if(gcd(L[0].n,L[1].n)>1)bad=bad||{issue:"gcf",k:gcd(L[0].n,L[1].n)};
+  }
+  if(lin<2)return{ok:false,issue:"notfact"};if(bad)return{ok:false,...bad};return{ok:true}}
+function vertInfo(ast){
+  let sq=0,other=false;
+  for(const t of ast.ts){let hasVar=false,good=false;
+    for(const f of t.fs){if(f.t==="num")continue;
+      if(f.t==="pow"&&f.e===2&&f.b.t==="br"){const L=linOf(f.b.e);if(L&&qv(L[1])===1){good=true;hasVar=true;continue}}
+      if(f.t==="pow"&&f.e===2&&f.b.t==="var"){good=true;hasVar=true;continue}
+      hasVar=true;good=false;break}
+    if(hasVar){if(good)sq++;else other=true}}
+  return{ok:sq===1&&!other}}
+function vparts(P){/* a, h, k from a v² + b v + c */const a=P[2]||Q(0);if(a.n===0)return null;const h=qd(qneg(P[1]||Q(0)),qm(2,a));const k=qs(P[0]||Q(0),qm(a,qm(h,h)));return{a,h,k}}
+function checkExpr(q,str){
+  const A=q.ans,r=parseExpr(str);
+  if(!r)return{s:"empty",msg:"Type an answer first."};
+  const how=A.form==="factored"?`Type it like (2${A.v} + 1)(${A.v} − 3). Use ^2 or the ² button for a square.`:`Type it like 3(${A.v} − 2)^2 − 11. Use ^2 or the ² button for the square.`;
+  if(r.bad)return{s:"empty",msg:how};
+  const vars=new Set();let P;try{P=ptrim(evalNode(r.ast,vars))}catch(e){return{s:"empty",msg:how}}
+  const wrongVar=[...vars].find(x=>x!==A.v);if(wrongVar)return{s:"empty",msg:`Use the letter ${A.v} in your answer.`};
+  const T=ptrim(A.target),same=peq(P,T);
+  const TS=pstr(T.slice().reverse(),A.v),PS=pstr(P.slice().reverse(),A.v);
+  if(A.form==="factored"){
+    const f=factInfo(r.ast);
+    if(same&&f.ok)return{s:"ok"};
+    if(same&&f.issue==="gcf")return{s:"miss",msg:`Your brackets multiply to the right answer, but one bracket still has a common factor of ${f.k}. Take it out front so the brackets are fully factored.`};
+    if(same&&f.issue==="frac")return{s:"miss",msg:"Use whole numbers inside the brackets, like (2x − 3) instead of (x − 3/2)."};
+    if(same)return{s:"miss",msg:`That's the same as the question, but it isn't factored yet. Write it as brackets multiplied together, like (2${A.v} + 1)(${A.v} − 3).`};
+    if(P.length===3&&T.length===3){
+      const g=qd(T[2],P[2]);if(qv(g)!==1&&peq(P.map(x=>qm(x,g)),T))return{s:"miss",msg:qv(g)===-1?"Check the signs: your answer is the negative of the expression.":`Your brackets are right, but don't forget the common factor ${fh(g)} out front.`};
+      if(qeq(P[2],T[2])&&qeq(P[0],T[0])){if(qeq(P[1],qneg(T[1])))return{s:"miss",msg:`Check your signs: your brackets give ${termS(P[1],1,A.v)} in the middle instead of ${termS(T[1],1,A.v)}.`};
+        return{s:"miss",msg:`Your brackets give the right first and last terms, but the middle term is ${termS(P[1],1,A.v)} instead of ${termS(T[1],1,A.v)}. Check M and A again: you need two numbers that multiply to a × c and add to b.`}}}
+    return{s:"miss",msg:`Expand your answer with the box to check it: it gives ${PS}, but it should give ${TS}.`};
+  }
+  /* vertex form */
+  const f=vertInfo(r.ast);
+  if(same&&f.ok)return{s:"ok"};
+  if(same)return{s:"miss",msg:`That's equal to the question, but it isn't vertex form. Write it as a(${A.v} − h)² + k.`};
+  const U=vparts(P),V=vparts(T);
+  if(f.ok&&U&&V){
+    if(!qeq(U.a,V.a))return{s:"miss",msg:"Check a: it's the number you factor out of the first two terms. It stays in front of the bracket."};
+    if(!qeq(U.h,V.h)){if(qeq(U.h,qneg(V.h)))return{s:"miss",msg:`Check the sign inside the bracket. The bracket uses the label from the box: half of the b-value, with its own sign.`};return{s:"miss",msg:"Check the number inside the bracket: it's half of the b-value (after you factor out a)."}}
+    const sq=qm(V.h,V.h);if(qv(V.a)!==1&&qeq(U.k,qs(qa(V.k,qm(V.a,sq)),sq)))return{s:"miss",msg:"Check k: when you move the extra number out of the bracket, multiply it by a."};
+    return{s:"miss",msg:"Check k: the corner of the box is (half of b)². You add it and subtract it, then move the subtracted part out of the bracket."}}
+  return{s:"miss",msg:`Expand your answer to check it: it gives ${PS}, but it should give ${TS}.`};
+}
+function prettyExpr(s){return String(s).replace(/\s+/g,"").replace(/\^2/g,"²").replace(/\*/g,"").replace(/-/g,M).replace(/([^(])([+−])/g,"$1 $2 ").replace(/^ /,"")}
+const TBL=(rows,head)=>`<table class="tbl">${head?`<tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr>`:""}${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</table>`;
+
+/* =================== shared answer shapes =================== */
+const exprAns=(form,v,cs,answer,pre)=>({type:"expr",form,v,target:cs.slice().reverse().map(toQ),answer,pre:pre||"y =",fields:[{label:"your answer"}]});
+const ROOTF=(v)=>[{pre:`${v} =`,label:"first root"},{pre:`or ${v} =`,label:"second root"}];
+const XINTF=[{pre:"(",post:", 0)",label:"first x-intercept"},{pre:"and (",post:", 0)",label:"second x-intercept"}];
+const POIF=[{pre:"(",label:"x of the first point"},{pre:",",post:")",label:"y of the first point"},{pre:"and (",label:"x of the second point"},{pre:",",post:")",label:"y of the second point"}];
+/* common slips when solving the factors */
+function rootMiss(roots){return vals=>{
+  for(const v of vals){if(roots.some(r=>Math.abs(v-qv(r))<1e-6))continue;
+    if(roots.some(r=>qv(r)!==0&&Math.abs(v+qv(r))<1e-6))return "Watch the signs. If 2x − 7 = 0, then 2x = 7 (move the number across and change its sign).";
+    if(roots.some(r=>{const R=toQ(r);return R.n!==0&&R.d!==1&&Math.abs(Math.abs(v)-Math.abs(R.d/R.n))<1e-6}))return "Divide by the number in front of the variable: 2x = 7 gives x = 7/2, not 2/7.";}
+  return null}}
+const VS=["x","x","x","t","n","w"];
+
+/* =================== L1 factoring with a ≠ 1 =================== */
+function genL1(L){
+  for(let t=0;t<500;t++){
+    let F,g=1;const v=L===2?pick(VS):"x";
+    if(L===0)F=randFact({ps:[1],rs:[2,3,5,7],pos:true,qmax:7,aNot1:true,bmax:30,cmax:40});
+    else if(L===1)F=Math.random()<.5?randFact({ps:[1],rs:[2,3,5,7],qmax:8,neg:true,aNot1:true}):randFact({ps:[1,2,3],rs:[2,3,4,5],qmax:7,neg:Math.random()<.7,aNot1:true,ok:f=>[4,6,8,9,10,12,15].includes(f.a)});
+    else{const k=Math.random();
+      if(k<.2){const p=pick([2,3,4,5,6,7]),q=pick([1,3,5,7,9,11].filter(x=>gcd(x,p)===1));F={p,q:-q,r:p,s:q,a:p*p,b:0,c:-q*q};g=pick([1,1,2,3]);}
+      else if(k<.35){const p=pick([2,3,4,5]),q=pick([1,3,5,7].filter(x=>gcd(x,p)===1))*pick([1,-1]);F={p,q,r:p,s:q,a:p*p,b:2*p*q,c:q*q};}
+      else{F=randFact({ps:[1,2,3,4],rs:[2,3,5],qmax:9,aNot1:true,bmax:45,cmax:72});g=pick([1,2,3,-1,-2,4,5]);}}
+    if(!F)continue;const a=g*F.a,b=g*F.b,c=g*F.c;if(Math.abs(c)>150||Math.abs(b)>80)continue;
+    const FS=factorSteps(a,b,c,v,"y");if(!FS)continue;
+    const ansA=factA(FS.g,FS.p,FS.q,FS.r,FS.s,v);
+    return{skill:"l1",text:`<p>Factor fully.</p><p class="big">y = ${pstr([a,b,c],v)}</p>`,
+      ans:exprAns("factored",v,[a,b,c],ansA),
+      steps:FS.steps.concat([["Check: expand the brackets with the box. You get back the question.",`∴ y = ${factS(FS.g,FS.p,FS.q,FS.r,FS.s,v)}`]]),
+      hint:(FS.g!==1?`First take out the common factor ${sn(FS.g)}. Then f`:"F")+`ind two numbers that multiply to a × c and add to b. Put ${termS(FS.A,2,v)} top left and ${sn(FS.C)} bottom right in the box.`};
+  }
+}
+
+/* =================== L2 solving for roots =================== */
+function genL2(L){
+  const type=pick(L===0?["xint","roots","xint"]:L===1?["xint","roots","yval","moved"]:["moved","yval","poi","poi","roots"]);
+  for(let t=0;t<800;t++){
+    const F=L===0?randFact({ps:[1],rs:[2,3,5],qmax:6,aNot1:true}):randFact({ps:[1,2,3],rs:[2,3,5],qmax:8,aNot1:true,bmax:40,cmax:60});
+    if(!F)continue;let g=L===2&&Math.random()<.3?pick([2,-1,3]):1;
+    const a=g*F.a,b=g*F.b,c=g*F.c;
+    if(type==="xint"||type==="roots"){
+      const FS=factorSteps(a,b,c,"x",type==="xint"?"0":"0");if(!FS)continue;const [r1,r2]=FS.roots;if(qeq(r1,r2))continue;
+      const xint=type==="xint";
+      return{skill:"l2",text:xint?`<p>What are the x-intercepts of <span class="big">y = ${pstr([a,b,c])}</span>?</p>`:`<p>Determine the roots of the equation.</p><p class="big">${pstr([a,b,c])} = 0</p>`,
+        ans:{type:"num",fields:xint?XINTF:ROOTF("x"),vals:[r1,r2],orderFree:true},missFn:rootMiss([r1,r2]),
+        steps:(xint?[["The x-intercepts are where y = 0. Sub y = 0",`0 = ${pstr([a,b,c])}`]]:[]).concat(FS.steps,zeroSteps(FS,"x"),[["Conclusion",xint?`∴ The x-intercepts are ${pt(r1,0)} and ${pt(r2,0)}.`:`∴ x = ${fh(r1)} or x = ${fh(r2)}`]]),
+        hint:(xint?"Set y = 0. ":"")+"Factor with the box (M: a × c, A: b), then set each bracket equal to 0."};
+    }
+    if(type==="yval"||type==="moved"){
+      const k=nz(-9,9);const C=c+k;
+      const FS=factorSteps(a,b,c,"x","0");if(!FS)continue;const [r1,r2]=FS.roots;if(qeq(r1,r2))continue;
+      if(type==="yval"){
+        return{skill:"l2",text:`<p>For <span class="big">y = ${pstr([a,b,C])}</span>, what are the x-values when <span class="hl">y = ${sn(k)}</span>? Give the points.</p>`,
+          ans:{type:"num",fields:[{pre:"(",post:`, ${sn(k)})`,label:"first x-value"},{pre:"and (",post:`, ${sn(k)})`,label:"second x-value"}],vals:[r1,r2],orderFree:true},
+          missFn:v=>{const F2=factorSteps(a,b,C,"x","0");if(F2&&v.some(x=>F2.roots.some(r=>Math.abs(x-qv(r))<1e-6)))return `Those are the x-intercepts (where y = 0). Set y = ${sn(k)} first, then move it to the other side.`;return rootMiss([r1,r2])(v)},
+          steps:[[`Set y = ${sn(k)}`,`${sn(k)} = ${pstr([a,b,C])}`],[`${k>0?"Subtract":"Add"} ${Math.abs(k)} on both sides so one side is 0 (we need A × B = 0)`,`0 = ${pstr([a,b,c])}`],...FS.steps,...zeroSteps(FS,"x"),["Conclusion",`∴ The points are ${pt(r1,k)} and ${pt(r2,k)}.`]],
+          hint:`Set y = ${sn(k)}, then move ${sn(k)} to the other side so one side is 0. Then factor.`};
+      }
+      /* both sides have numbers: a x² + b x + C = k */
+      return{skill:"l2",text:`<p>Determine the roots of the equation.</p><p class="big">${pstr([a,b,C])} = ${sn(k)}</p>`,
+        ans:{type:"num",fields:ROOTF("x"),vals:[r1,r2],orderFree:true},missFn:rootMiss([r1,r2]),
+        steps:[[`${k>0?"Subtract":"Add"} ${Math.abs(k)} on both sides so one side is 0`,`0 = ${pstr([a,b,c])}`],...FS.steps,...zeroSteps(FS,"x"),["Conclusion",`∴ x = ${fh(r1)} or x = ${fh(r2)}`]],
+        hint:"Get 0 on one side first. Then factor with the box and set each bracket equal to 0."};
+    }
+    /* two parabolas: y₁ = (d + a)x² + (e + b)x + (f + c), y₂ = dx² + ex + f */
+    const d=nz(-3,3),e=ri(-6,6),f=ri(-8,8);const A1=a+d,B1=b+e,C1=c+f;if(A1===0||A1===d)continue;
+    const FS=factorSteps(a,b,c,"x","0");if(!FS)continue;const [r1,r2]=FS.roots;if(qeq(r1,r2))continue;
+    const y1=evalQ([d,e,f],r1),y2=evalQ([d,e,f],r2);if(Math.abs(qv(y1))>60||Math.abs(qv(y2))>60||toQ(y1).d>4||toQ(y2).d>4)continue;
+    const moveTxt=`${pstr([A1,B1,C1])} ${M} (${pstr([d,e,f])}) = 0`;
+    return{skill:"l2",text:`<p>Determine the points of intersection of the two parabolas.</p><p class="big">Q₁: y = ${pstr([A1,B1,C1])}<br>Q₂: y = ${pstr([d,e,f])}</p>`,
+      ans:{type:"num",fields:POIF,vals:[r1,y1,r2,y2],pairs:true},
+      steps:[["Set the equations equal (y = y)",`${pstr([A1,B1,C1])} = ${pstr([d,e,f])}`],["Move everything to the left side and collect like terms",`${moveTxt}<br>0 = ${pstr([a,b,c])}`],...FS.steps,...zeroSteps(FS,"x"),
+        [`Sub x = ${fh(r1)} into Q₂`,`y = ${subS([d,e,f],r1)} = ${fh(y1)}`],[`Sub x = ${fh(r2)} into Q₂`,`y = ${subS([d,e,f],r2)} = ${fh(y2)}`],["Conclusion",`∴ The intersections are at ${pt(r1,y1)} and ${pt(r2,y2)}.`]],
+      hint:"Set the two equations equal, move everything to one side, factor, then sub each x back into one of the equations to get y."};
+  }
+}
+
+/* =================== L3 intercepts & roots work period =================== */
+function genL3(L){
+  const type=pick(L===0?["a1","a1","int1"]:L===1?["int","a1","int","l1"]:["special","int","special","l2"]);
+  if(type==="l1"){const q=genL1(L);q.skill="l3";return q}
+  if(type==="l2"){const q=genL2(L);q.skill="l3";return q}
+  for(let t=0;t<800;t++){
+    if(type==="a1"){
+      const F=randFact({ps:[1],rs:[1],qmax:L===0?8:12,neg:L>0,bmax:30,cmax:90,allowSq:false});if(!F)continue;
+      const g=L===1&&Math.random()<.3?pick([2,3,-1,5]):1;const a=g,b=g*F.b,c=g*F.c;const FS=factorSteps(a,b,c,"x","y");if(!FS)continue;
+      return{skill:"l3",text:`<p>Factor fully.</p><p class="big">y = ${pstr([a,b,c])}</p>`,ans:exprAns("factored","x",[a,b,c],factA(FS.g,FS.p,FS.q,FS.r,FS.s,"x")),
+        steps:FS.steps.concat([["Check by expanding",`∴ y = ${factS(FS.g,FS.p,FS.q,FS.r,FS.s,"x")}`]]),
+        hint:(g!==1?`Take out the common factor ${sn(g)} first. Then f`:"F")+"ind two numbers that multiply to c and add to b. The box works for a = 1 too."};
+    }
+    if(type==="int"||type==="int1"){
+      const F=type==="int1"?randFact({ps:[1],rs:[1],qmax:8,neg:true}):randFact({ps:[1,2,3],rs:[1,2,3,5],qmax:8,neg:true,bmax:40,cmax:60});if(!F)continue;
+      const g=L===2?pick([1,2,-1,-2,3]):1;const a=g*F.a,b=g*F.b,c=g*F.c;const FS=factorSteps(a,b,c,"x","0");if(!FS)continue;const [r1,r2]=FS.roots;if(qeq(r1,r2))continue;
+      return{skill:"l3",text:`<p>Find the x-intercepts and the y-intercept of <span class="big">y = ${pstr([a,b,c])}</span>.</p>`,
+        ans:{type:"num",fields:[{pre:"x-intercepts: (",post:", 0)",label:"first x-intercept"},{pre:"and (",post:", 0)",label:"second x-intercept"},{pre:"y-intercept: (0,",post:")",label:"y-intercept"}],vals:[r1,r2,c],orderFree:true},
+        missFn:rootMiss([r1,r2]),fieldMsg:[null,null,"The y-intercept is where x = 0. Sub x = 0: only the c-value is left."],
+        steps:[["y-intercept: sub x = 0",`y = ${subS([a,b,c],Q(0))} = ${sn(c)} → (0, ${sn(c)})`],["x-intercepts: sub y = 0",`0 = ${pstr([a,b,c])}`],...FS.steps,...zeroSteps(FS,"x"),["Conclusion",`∴ The x-intercepts are ${pt(r1,0)} and ${pt(r2,0)}. The y-intercept is (0, ${sn(c)}).`]],
+        hint:"For the y-intercept, sub x = 0. For the x-intercepts, sub y = 0 and factor."};
+    }
+    /* special products, factored with the same box */
+    const k=Math.random();let F,g=pick([1,1,2,3,-1]);
+    if(k<.5){const p=pick([1,2,3,4,5,6]),q=pick([1,2,3,4,5,6,7,8,9,10].filter(x=>gcd(x,p)===1));F={p,q:-q,r:p,s:q,a:p*p,b:0,c:-q*q}}
+    else{const p=pick([1,2,3,4,5]),q=pick([1,2,3,4,5,6,7].filter(x=>gcd(x,p)===1))*pick([1,-1]);F={p,q,r:p,s:q,a:p*p,b:2*p*q,c:q*q};if(g<0)g=1}
+    const a=g*F.a,b=g*F.b,c=g*F.c;const FS=factorSteps(a,b,c,"x","y");if(!FS)continue;
+    return{skill:"l3",text:`<p>Factor fully. <span class="note">(special product)</span></p><p class="big">y = ${pstr([a,b,c])}</p>`,ans:exprAns("factored","x",[a,b,c],factA(FS.g,FS.p,FS.q,FS.r,FS.s,"x")),
+      steps:FS.steps.concat([[F.b===0?"Difference of squares: (a − b)(a + b)":"Perfect square trinomial: the two brackets are the same",`∴ y = ${factS(FS.g,FS.p,FS.q,FS.r,FS.s,"x")}`]]),
+      hint:F.b===0?"There's no middle term, so b = 0. In the box, the two middle cells must add to 0.":"Check whether the first and last terms are perfect squares. The box still works."};
+  }
+}
+
+/* =================== L4 vertex by symmetry =================== */
+function genL4(L){
+  const type=L===0?"a1":L===1?pick(["same","same","gcf","a1"]):pick(["gen","gcf","trick","trick","same"]);
+  for(let t=0;t<1500;t++){
+    let F,g=1;
+    if(type==="a1"){F=randFact({ps:[1],rs:[1],qmax:9,neg:true,ok:f=>(f.q+f.s)%2===0})}
+    else if(type==="same"){const p=pick([2,3]),vx=ri(-4,4),q=nz(-9,9),s=-2*p*vx-q;if(gcd(p,q)!==1||gcd(p,Math.abs(s))!==1||s===0||q===s)continue;F={p,q,r:p,s,a:p*p,b:p*(q+s),c:q*s}}
+    else if(type==="gcf"){F=randFact({ps:[1],rs:[1],qmax:8,neg:true,ok:f=>(f.q+f.s)%2===0});g=pick([-1,-2,-3,2,3])}
+    else if(type==="gen"){F=randFact({ps:[1,2,3],rs:[2,3,5],qmax:7,aNot1:true,bmax:40,cmax:60})}
+    if(type==="trick"){
+      const a=pick([1,2,-1,-2,3,-3]),b=nz(-12,12),c=nz(-9,9);if(b%a!==0&&Math.abs(a)!==2)continue;
+      const vx=Q(-b,2*a),vy=evalQ([a,b,c],vx);if(Math.abs(qv(vy))>80)continue;
+      /* must not factor nicely, so the trick is needed */
+      const disc=b*b-4*a*c;if(disc>=0&&isSq(disc))continue;
+      const x2=Q(-b,a);
+      return{skill:"l4",text:`<p>This one doesn't factor. Find two points with the same y-value, then use symmetry to find the vertex of <span class="big">y = ${pstr([a,b,c])}</span>.</p>`,
+        ans:{type:"num",fields:PTF("V"),vals:[vx,vy]},
+        steps:[[`Set y equal to the y-intercept (${sn(c)}) to get two points with the same y-value`,`${sn(c)} = ${pstr([a,b,c])}`],[`${c>0?"Subtract":"Add"} ${Math.abs(c)} on both sides`,`0 = ${pstr([a,b,0])}`],["Common factor x",`0 = x(${pstr([a,b])})`],
+          ["Set each factor equal to 0",`x = 0 &nbsp; or &nbsp; ${pstr([a,b])} = 0 → ${a===1?"":termS(a,1,"x")+" = "+sn(-b)+" → "}x = ${fh(x2)}`],
+          ["The vertex is halfway between them",`V<sub>x</sub> = ${fr(`0 + ${par(x2)}`,2)} = ${fh(vx)}`],[`Sub x = ${fh(vx)} to get V<sub>y</sub>`,`V<sub>y</sub> = ${subS([a,b,c],vx)} = ${fh(vy)}`],["Conclusion",`∴ The vertex is at ${pt(vx,vy)}.`]],
+        hint:`Set y = ${sn(c)} (the y-intercept). Then common factor x to get two x-values with the same y. The vertex is halfway between them.`};
+    }
+    if(!F)continue;const a=g*F.a,b=g*F.b,c=g*F.c;const FS=factorSteps(a,b,c,"x","y");if(!FS)continue;const [r1,r2]=FS.roots;if(qeq(r1,r2))continue;
+    const vx=qd(qa(r1,r2),2),vy=evalQ([a,b,c],vx);if(L<2&&!qint(vx))continue;if(toQ(vx).d>2||toQ(vy).d>4)continue;if(Math.abs(qv(vy))>120)continue;
+    return{skill:"l4",text:`<p>Use symmetry to determine the vertex of <span class="big">y = ${pstr([a,b,c])}</span>.</p>`,
+      ans:{type:"num",fields:PTF("V"),vals:[vx,vy]},
+      mistakes:[{f:0,val:qneg(vx),msg:"Check the sign of V<sub>x</sub>. Solve each bracket carefully: (x + 4) = 0 gives x = −4."}],
+      fieldMsg:[`Your V<sub>y</sub> matches your V<sub>x</sub>? Check V<sub>x</sub>: it's the average of the two x-intercepts.`,`V<sub>x</sub> is right. Sub x = ${fh(vx)} into the equation to get V<sub>y</sub>. Square the bracket first.`],
+      steps:[...FS.steps,["Set y = 0 to get the x-intercepts",`0 = ${factS(FS.g,FS.p,FS.q,FS.r,FS.s,"x")}`],...zeroSteps(FS,"x"),["The vertex is halfway between the x-intercepts",`V<sub>x</sub> = ${fr("x₁ + x₂",2)} = ${fr(`${fh(r1)} + ${par(r2)}`,2)} = ${fh(vx)}`],
+        [`Sub x = ${fh(vx)} to get V<sub>y</sub>`,`V<sub>y</sub> = ${subS([a,b,c],vx)} = ${fh(vy)}`],["Conclusion",`∴ The vertex is at ${pt(vx,vy)}.`]],
+      hint:"Factor and set y = 0 to get the two x-intercepts. The vertex is halfway between them: V<sub>x</sub> = (x₁ + x₂) ÷ 2. Then sub V<sub>x</sub> to get V<sub>y</sub>."};
+  }
+}
+
+/* =================== L5 completing the square =================== */
+function genL5(L){
+  for(let t=0;t<1000;t++){
+    let a,hh;/* hh = half of b/a (the box label) */
+    if(L===0){a=1;hh=Q(nz(-6,6))}
+    else if(L===1){a=pick([1,1,2,3,-1,-2,4,-3]);hh=Q(nz(-5,5))}
+    else{a=pick([1,2,-2,3,-1,4,-3,5]);hh=Math.random()<.6?Q(pick([1,3,5,7])*pick([1,-1]),2):Q(nz(-6,6))}
+    const c=nz(-12,12);const B=qm(2,hh),b=qm(a,B);if(!qint(b))continue;
+    const corner=qm(hh,hh),h=qneg(hh),k=qs(c,qm(a,corner));if(Math.abs(qv(k))>90)continue;
+    const st=[];const inner=pstr([1,B,0]);const out=a===1?"":gpre(a);
+    if(a!==1)st.push(["Factor the a-value out of the first two terms only",`y = ${out}(${inner}) ${c<0?M:"+"} ${Math.abs(c)}`]);
+    const lab=termS(hh,0,"x",true),mc=termS(hh,1,"x",true);
+    st.push([`Put ${inner} in the table. Split the b-value in half: ${termS(B,1,"x")} becomes ${mc} and ${mc}`,boxH(["x",lab],["x",lab],[["x²",mc],[mc,"?"]],{split:true})]);
+    st.push([`Complete the square: the corner is (${fh(hh)})² = ${fh(corner)}. Add it and subtract it, so nothing changes`,boxH(["x",lab],["x",lab],[["x²",mc],[mc,termS(corner,0,"x",true)]],{corner:true})+`<span class="purple">${termS(corner,0,"x",true)} ${M}${fh(corner)}</span>`]);
+    st.push(["Write it in the bracket",`y = ${out}(${inner} + ${fh(corner)} ${M} ${fh(corner)}) ${c<0?M:"+"} ${Math.abs(c)}`]);
+    const moved=qm(a,qneg(corner));
+    st.push([a===1?`Simplify: the box is ${brV("x",h)}²`:`Simplify: the box is ${brV("x",h)}². Move ${M}${fh(corner)} out of the bracket: multiply it by ${sn(a)}`,`y = ${out}${brV("x",h)}² ${qv(moved)<0?M:"+"} ${fh(qabs(moved))} ${c<0?M:"+"} ${Math.abs(c)}`]);
+    st.push([`Vertex form. The vertex is ${pt(h,k)}`,`y = ${vfS(a,h,k,"x")}`]);
+    return{skill:"l5",text:`<p>Convert to vertex form by completing the square.</p><p class="big">y = ${pstr([a,b,c])}</p>`,
+      ans:exprAns("vertex","x",[a,b,c],vfA(a,h,k,"x")),steps:st,
+      hint:(a!==1?`Factor ${sn(a)} out of the first two terms. `:"")+`Split the b-value in half in the box. The corner is (half)². Add it and subtract it.`};
+  }
+}
+
+/* =================== sketches (SVG, theme colours from CSS) =================== */
+const SV=(w,h,inner)=>({type:"svg",html:`<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img">${inner}</svg>`});
+const tx=(x,y,t,o={})=>`<text x="${x}" y="${y}" class="sv-t${o.pen?" sv-p":""}${o.small?" sv-s":""}" text-anchor="${o.a||"middle"}">${t}</text>`;
+function rectSvg(top,side,inside){return SV(300,170,`<rect x="70" y="30" width="170" height="100" class="sv-f"/>${tx(155,152,top,{pen:true})}${tx(252,86,side,{pen:true,a:"start"})}${inside?tx(155,86,inside,{small:true}):""}`)}
+function frameSvg(Lt,Wt){return SV(320,200,`<rect x="50" y="15" width="220" height="150" class="sv-f"/><rect x="80" y="45" width="160" height="90" class="sv-in"/>${tx(160,86,"photo",{small:true})}${tx(160,106,`${Lt} by ${Wt}`)}${tx(160,37,"x",{pen:true})}${tx(65,95,"x",{pen:true})}${tx(255,95,"x",{pen:true})}${tx(160,155,"x",{pen:true})}${tx(160,188,`total: (${Lt.replace(" cm","")} + 2x) by (${Wt.replace(" cm","")} + 2x)`,{pen:true,small:true})}`)}
+function boxSvg(Lt,Wt){const sq=(x,y)=>`<rect x="${x}" y="${y}" width="28" height="28" class="sv-cut"/>`;
+  return SV(320,190,`<rect x="50" y="20" width="220" height="140" class="sv-f"/>${sq(50,20)}${sq(242,20)}${sq(50,132)}${sq(242,132)}<rect x="78" y="48" width="164" height="84" class="sv-in sv-dash"/>${tx(64,15,"x",{pen:true})}${tx(160,182,Lt)}${tx(44,94,Wt,{a:"end"})}${tx(160,95,"base",{small:true})}`)}
+function wallSvg(F){let h="";for(let i=0;i<16;i++)h+=`<line x1="${60+i*13}" y1="22" x2="${68+i*13}" y2="12" class="sv-d"/>`;
+  return SV(320,170,`${h}<line x1="55" y1="24" x2="265" y2="24" class="sv-w"/>${tx(160,10,"barn wall (no fence)",{small:true})}<path d="M80 24 V124 H240 V24" class="sv-l"/>${tx(70,80,"x",{pen:true,a:"end"})}${tx(250,80,"x",{pen:true,a:"start"})}${tx(160,148,`${F} ${M} 2x`,{pen:true})}`)}
+function pensSvg(n){let L="";for(let i=1;i<n;i++){const x=60+200*i/n;L+=`<line x1="${x}" y1="25" x2="${x}" y2="125" class="sv-l"/>`}
+  return SV(320,165,`<rect x="60" y="25" width="200" height="100" class="sv-l sv-f2"/>${L}${tx(50,80,"w",{pen:true,a:"end"})}${tx(160,18,"l",{pen:true})}${tx(160,150,`${n+1} widths + 2 lengths`,{small:true})}`)}
+function archSvg(W,H,o={}){const X=x=>40+x/W*240,Y=y=>150-y/H*110;let d="";for(let i=0;i<=40;i++){const x=W*i/40;d+=(i?"L":"M")+X(x).toFixed(1)+" "+Y(-4*H/(W*W)*x*(x-W)).toFixed(1)}
+  let truck="";if(o.truck){const [w,h]=o.truck;truck=`<rect x="${X(W/2-w/2)}" y="${Y(h)}" width="${X(W/2+w/2)-X(W/2-w/2)}" height="${Y(0)-Y(h)}" class="sv-truck"/>`}
+  let line="";if(o.at!=null)line=`<line x1="${X(o.at)}" y1="${Y(0)}" x2="${X(o.at)}" y2="${Y(-4*H/(W*W)*o.at*(o.at-W))}" class="sv-d"/>`;
+  return SV(320,185,`<line x1="40" y1="${Y(0)}" x2="296" y2="${Y(0)}" class="sv-ax"/><line x1="40" y1="${Y(0)+6}" x2="40" y2="22" class="sv-ax"/>${truck}${line}<path d="${d}" class="sv-l"/>
+    <circle cx="${X(0)}" cy="${Y(0)}" r="4" class="sv-dot"/><circle cx="${X(W)}" cy="${Y(0)}" r="4" class="sv-dot"/><circle cx="${X(W/2)}" cy="${Y(H)}" r="4" class="sv-dot"/>
+    ${tx(X(0),Y(0)+20,"(0, 0)",{small:true})}${tx(X(W),Y(0)+20,`(${W}, 0)`,{small:true})}${tx(X(W/2),Y(H)-10,`(${W/2}, ${H})`,{small:true})}`)}
+function fountainSvg(y0,p,k,land){const S=Math.max(land*1.1,p*2.2);const X=x=>40+x/S*250,Y=y=>150-y/(k*1.15)*120;const a=(y0-k)/(p*p);let d="";for(let i=0;i<=40;i++){const x=land*i/40;d+=(i?"L":"M")+X(x).toFixed(1)+" "+Y(a*(x-p)**2+k).toFixed(1)}
+  return SV(320,180,`<line x1="30" y1="${Y(0)}" x2="300" y2="${Y(0)}" class="sv-ax"/><line x1="40" y1="${Y(0)+6}" x2="40" y2="15" class="sv-ax"/><path d="${d}" class="sv-l"/><circle cx="${X(0)}" cy="${Y(y0)}" r="4" class="sv-dot"/><circle cx="${X(p)}" cy="${Y(k)}" r="4" class="sv-dot"/>
+    ${tx(X(0)+6,Y(y0)+4,`(0, ${nf(y0)})`,{small:true,a:"start"})}${tx(X(p),Y(k)-10,`(${nf(p)}, ${nf(k)})`,{small:true})}${tx(X(land),Y(0)+20,"lands?",{small:true})}`)}
+
+function subD(cs,x){const n=cs.length;let s="";cs.forEach((c,i)=>{const p=n-1-i,val=qv(c);if(val===0)return;const ab=Math.abs(val);let body;if(p===0)body=nf(ab);else{body=`${ab===1?"":nf(ab)}(${nf(x)})${p===2?"²":""}`}s+=s===""?(val<0?M:"")+body:(val<0?" "+M+" ":" + ")+body});return s}
+function vfD(a,h,k,v){const pre=a===1?"":a===-1?M:sn(a);return `${pre}${h===0?v:`(${v} ${h<0?"+":M} ${nf(Math.abs(h))})`}²${k===0?"":k<0?" "+M+" "+nf(-k):" + "+nf(k)}`}
+/* =================== L6 height and time =================== */
+const CTX6=[["A stone is thrown from the top of a cliff","above the water","hit the water","How high is the cliff?"],["A ball is thrown upward from the top of a building","above the ground","hit the ground","How tall is the building?"],
+  ["A golf ball is hit from the top of a hill","above the valley floor","land","How high is the hill?"],["A flare is fired from the deck of a ship","above the water","land in the water","How high is the deck?"],
+  ["A water balloon is launched from a balcony","above the ground","hit the ground","How high is the balcony?"],["A rocket is launched from a tower","above the ground","land","How high is the tower?"]];
+const TF=(lbl)=>[{pre:lbl,post:"s",label:"time in seconds"}];
+function genL6(L){
+  const type=pick(L===0?["fac_launch","fac_land","fac_max","vtx_max"]:L===1?["std_land","std_max","std_at","vtx_launch","vtx_land","fac_max"]:["std_atfrac","trick","vtx_landdec","std_max","std_at"]);
+  for(let tr=0;tr<1500;tr++){
+    const C=pick(CTX6);const head=`<p>${C[0]}. Its height ${C[1]}, h, in metres after t seconds is</p>`;
+    if(type.startsWith("fac")||type.startsWith("std")){
+      const T=ri(2,8),U=ri(1,Math.min(4,T-1));const b=5*(T-U),c=5*T*U;const vx=Q(T-U,2),vy=evalQ([-5,b,c],vx);
+      const fac=type.startsWith("fac");const eq=fac?`h = ${M}5(t ${M} ${T})(t + ${U})`:`h = ${pstr([-5,b,c],"t")}`;
+      const FS=factorSteps(-5,b,c,"t","0");if(!FS)continue;
+      const facSteps=fac?[]:FS.steps;const facLine=fac?`0 = ${M}5(t ${M} ${T})(t + ${U})`:null;
+      const solve=fac?[["The ground (or water) is h = 0",facLine],["Set each factor equal to 0",`t ${M} ${T} = 0 → t = ${T} &nbsp; or &nbsp; t + ${U} = 0 → t = ${M}${U}`]]:[["It lands when h = 0",`0 = ${pstr([-5,b,c],"t")}`],...facSteps,["Set each factor equal to 0",`t = ${T} &nbsp; or &nbsp; t = ${M}${U}`]];
+      if(type==="fac_launch"){
+        return{skill:"l6",text:head+`<p class="big">${eq}</p><p>${C[3]}</p>`,ans:{type:"num",fields:[{pre:"h =",post:"m",label:"height in metres"}],vals:[c]},
+          mistakes:[{f:0,val:vy,msg:"That's the maximum height. The start is when t = 0."}],
+          steps:[["The start is when t = 0",`h = ${M}5(0 ${M} ${T})(0 + ${U})`],["Simplify",`h = ${M}5(${M}${T})(${U}) = ${c}`],["Conclusion",`∴ It starts ${c} m ${C[1]}.`]],hint:"At the start, no time has passed. Sub t = 0."};
+      }
+      if(type==="fac_land"||type==="std_land"){
+        return{skill:"l6",text:head+`<p class="big">${eq}</p><p>When does it ${C[2]}?</p>`,ans:{type:"num",fields:TF("t ="),vals:[T]},
+          mistakes:[{f:0,val:-U,msg:"Time can't be negative, so that root is inadmissible."},{f:0,val:qv(vx),msg:"That's the time of the maximum height. It lands when h = 0."}],
+          steps:[...solve,["Time can't be negative",`t = ${M}${U} is inadmissible`],["Conclusion",`∴ It will ${C[2]} after ${T} s.`]],hint:fac?"It lands when h = 0. Set each bracket equal to 0. Reject the negative time.":"Set h = 0, take out the common factor −5, then factor with the box. Reject the negative time."};
+      }
+      if(type==="fac_max"||type==="std_max"){
+        return{skill:"l6",text:head+`<p class="big">${eq}</p><p>What is the maximum height, and when does it happen?</p>`,ans:{type:"num",fields:[{pre:"max height",post:"m",label:"maximum height"},{pre:"at t =",post:"s",label:"time"}],vals:[vy,vx]},
+          mistakes:[{f:0,val:c,msg:"That's the starting height (t = 0). The maximum is at the vertex, halfway between the zeros."}],fieldMsg:["The time is right. Sub it into the equation to get the maximum height.","The height is right. Check the time: it's halfway between the zeros."],
+          steps:[...solve,["The maximum height is halfway between the zeros",`V<sub>x</sub> = ${fr(`${T} + (${M}${U})`,2)} = ${fh(vx)}`],[`Sub t = ${nf(qv(vx))}`,fac?`V<sub>y</sub> = ${M}5(${nf(qv(vx))} ${M} ${T})(${nf(qv(vx))} + ${U}) = ${nf(qv(vy))}`:`V<sub>y</sub> = ${subD([-5,b,c],qv(vx))} = ${nf(qv(vy))}`],
+            ["Conclusion",`∴ The maximum height is ${nf(qv(vy))} m at ${nf(qv(vx))} s.`]],hint:"Find the zeros (h = 0). The maximum is halfway between them. Sub that time to get the height."};
+      }
+      if(type==="std_at"){
+        const t1=ri(1,T-1),t2=T-U-t1;if(t2<=0||t2===t1)continue;const H=qv(evalQ([-5,b,c],Q(t1)));if(H<=c&&t2<=0)continue;
+        const FS2=factorSteps(-5,b,c-H,"t","0");if(!FS2)continue;
+        return{skill:"l6",text:head+`<p class="big">${eq}</p><p>When is it at a height of ${H} m?</p>`,ans:{type:"num",fields:[{pre:"t =",post:"s",label:"first time"},{pre:"and t =",post:"s",label:"second time"}],vals:[Math.min(t1,t2),Math.max(t1,t2)],orderFree:true},
+          steps:[[`Set h = ${H}`,`${H} = ${pstr([-5,b,c],"t")}`],[`Subtract ${H} on both sides so one side is 0`,`0 = ${pstr([-5,b,c-H],"t")}`],...FS2.steps,["Set each factor equal to 0",`t = ${t1} &nbsp; or &nbsp; t = ${t2}`],["Conclusion",`∴ It is at ${H} m at ${Math.min(t1,t2)} s (going up) and ${Math.max(t1,t2)} s (coming down).`]],
+          hint:`Set h = ${H}. Move ${H} to the other side so one side is 0, then factor.`};
+      }
+    }
+    if(type==="std_atfrac"){/* −5t² + (5n + m)t + c, at height c + mn → roots m/5 and n */
+      const n=ri(2,4),m=pick([1,2,3,4,6,7,8].filter(x=>x<5*n)),c=pick([1,2,3,5,10]);const b=5*n+m,H=c+m*n;
+      const FS=factorSteps(-5,b,c-H,"t","0");if(!FS)continue;const r1=Q(m,5);
+      return{skill:"l6",text:head+`<p class="big">h = ${pstr([-5,b,c],"t")}</p><p>When is it at a height of ${H} m? Round to 2 decimal places if needed.</p>`,
+        ans:{type:"num",fields:[{pre:"t =",post:"s",label:"first time"},{pre:"and t =",post:"s",label:"second time"}],vals:[m/5,n],orderFree:true},
+        steps:[[`Set h = ${H}`,`${H} = ${pstr([-5,b,c],"t")}`],[`Subtract ${H} so one side is 0`,`0 = ${pstr([-5,b,c-H],"t")}`],...FS.steps,...zeroSteps(FS,"t"),["Conclusion",`∴ It is at ${H} m at ${nf(m/5)} s and ${n} s.`]],
+        hint:`Set h = ${H} and move it over. Here a × c is not a nice multiple of 5, so use the full box method.`};
+    }
+    if(type==="trick"){
+      const b=pick([6,8,12,14,16,18,22,24]),c=pick([Q(1),Q(3,2),Q(2),Q(5,2),Q(1,2)]);const t2=Q(b,5),vx=Q(b,10),vy=evalQ([-5,b,c],vx);
+      return{skill:"l6",text:`<p>A ball is thrown upward from a hand ${nf(qv(c))} m above the ground. Its height is</p><p class="big">h = ${M}5t² + ${b}t + ${nf(qv(c))}</p><p>What is the maximum height, and when does it happen? <span class="note">(It doesn't factor. Find two times with the same height.)</span></p>`,
+        ans:{type:"num",fields:[{pre:"max height",post:"m",label:"maximum height"},{pre:"at t =",post:"s",label:"time"}],vals:[qv(vy),qv(vx)]},
+        steps:[[`Set the height to the y-intercept (${nf(qv(c))}) to get two points with the same y-value`,`${nf(qv(c))} = ${M}5t² + ${b}t + ${nf(qv(c))}`],[`Subtract ${nf(qv(c))}`,`0 = ${M}5t² + ${b}t`],["Common factor t",`0 = t(${M}5t + ${b})`],
+          ["Set each factor equal to 0",`t = 0 &nbsp; or &nbsp; ${M}5t + ${b} = 0 → ${M}5t = ${M}${b} → t = ${fh(t2)}`],["The vertex is halfway",`V<sub>x</sub> = ${fr(`0 + ${fh(t2)}`,2)} = ${fh(vx)} → ${nf(qv(vx))} s`],
+          [`Sub t = ${nf(qv(vx))}`,`V<sub>y</sub> = ${M}5(${nf(qv(vx))})² + ${b}(${nf(qv(vx))}) + ${nf(qv(c))} = ${nf(qv(vy))}`],["Conclusion",`∴ The maximum height is ${nf(qv(vy))} m at ${nf(qv(vx))} s.`]],
+        hint:`Set h = ${nf(qv(c))}. Subtract it, then common factor t. The two times have the same height, so the vertex is halfway between them.`};
+    }
+    /* vertex form h = −5(t − p)² + k */
+    const nice=type!=="vtx_landdec";
+    const p=pick(nice?[1,2,3,1.2,1.5,2.5,0.5]:[1,1.5,2,2.5,1.2,0.8]);let k,land;
+    if(nice){const d=pick([1,1.2,1.5,2,2.5,3,0.8,1.6]);if(d<=p)continue;k=5*d*d;land=p+d}else{k=pick([20,24.2,30,18,36,45,27.5]);land=p+Math.sqrt(k/5);if(isSq(k/5))continue}
+    const h0=k-5*p*p;if(h0<=0.2)continue;
+    const kS=nf(k),pS=nf(p),eq=`h = ${M}5(t ${M} ${pS})² + ${kS}`;
+    if(type==="vtx_max"){
+      return{skill:"l6",text:`<p>A soccer ball is kicked. Its height h, in metres, after t seconds is</p><p class="big">${eq}</p><p>What is the maximum height, and when does it happen?</p>`,ans:{type:"num",fields:[{pre:"max height",post:"m",label:"maximum height"},{pre:"at t =",post:"s",label:"time"}],vals:[k,p]},
+        fieldMsg:["The time is right. The maximum height is the k-value.","The height is right. The time is the h-value of the vertex: (t − h), so watch the sign."],
+        steps:[["Vertex form h = a(t − h)² + k gives the vertex (h, k)",`(h, k) = (${pS}, ${kS})`],["Conclusion",`∴ The maximum height is ${kS} m at ${pS} s.`]],hint:"In vertex form, the vertex (h, k) is the maximum. k is the height and h is the time."};
+    }
+    if(type==="vtx_launch"){
+      return{skill:"l6",text:head+`<p class="big">${eq}</p><p>${C[3]}</p>`,ans:{type:"num",fields:[{pre:"h =",post:"m",label:"height in metres"}],vals:[h0]},
+        mistakes:[{f:0,val:k,msg:"That's the maximum height. The start is when t = 0."}],
+        steps:[["The start is when t = 0",`h = ${M}5(0 ${M} ${pS})² + ${kS}`],["Square first, then multiply",`h = ${M}5(${nf(p*p)}) + ${kS} = ${nf(h0)}`],["Conclusion",`∴ It starts ${nf(h0)} m ${C[1]}.`]],hint:"Sub t = 0. Do the bracket and the square first."};
+    }
+    /* landing with square roots */
+    const kd=k/5,r=Math.sqrt(kd);
+    return{skill:"l6",text:`<p>A soccer ball is kicked. Its height h, in metres, after t seconds is</p><p class="big">${eq}</p><p>When does the ball land?${nice?"":" Round to 2 decimal places."}</p>`,
+      ans:{type:"num",fields:[{pre:"t =",post:"s",label:"landing time",round:!nice}],vals:[land]},
+      mistakes:[{f:0,val:p-r,msg:"That time is negative, so it's inadmissible. Use the + root."},{f:0,val:p,msg:"That's when the ball is highest. It lands when h = 0."}],
+      steps:[["The ball lands at h = 0",`0 = ${M}5(t ${M} ${pS})² + ${kS}`],[`Subtract ${kS} on both sides`,`${M}${kS} = ${M}5(t ${M} ${pS})²`],["Divide both sides by −5",`${nf(kd)} = (t ${M} ${pS})²`],["Square root both sides (±)",`±√${nf(kd)} = t ${M} ${pS}${nice?`<br>±${nf(r)} = t ${M} ${pS}`:""}`],
+        [`Add ${pS} on both sides`,`t = ${pS} ± ${nice?nf(r):"√"+nf(kd)}`],["Find both times",`t₁ = ${pS} ${M} ${nice?nf(r):"√"+nf(kd)} = ${nf(p-r)} (inadmissible)<br>t₂ = ${pS} + ${nice?nf(r):"√"+nf(kd)} = ${nf(land)}`],["Conclusion",`∴ The ball lands after ${nice?nf(land):f2(land)} s.`]],
+      hint:"Set h = 0. Move k over, divide by −5, then square root both sides (±). Reject the negative time."};
+  }
+}
+
+/* =================== L7 geometry problems =================== */
+function genL7(L){
+  const type=pick(L===0?["rect","rect","frame"]:L===1?["rect","frame","box"]:["frame2","box2","tri","rect"]);
+  for(let t=0;t<2000;t++){
+    if(type==="rect"){
+      const w=ri(3,L===0?9:12),q=L===0?pick([1,2]):pick([1,2,3]),p=L===0?ri(1,6):nz(-5,7);const l=q*w+p;if(l<=w)continue;const A=w*l;
+      const FS=factorSteps(q,p,-A,"w","0");if(!FS)continue;const other=FS.roots.find(r=>qv(r)<0);
+      const rel=(q===1?"":q===2?"twice ":"three times ")+(q===1?"its width":"its width");const phr=`${Math.abs(p)} m ${p>0?"more":"less"} than ${rel}`;
+      const ctx=pick(["rectangular garden","rectangular patio","rectangular poster","rectangular dog run"]);const u=ctx.includes("poster")?"cm":"m";
+      return{skill:"l7",text:`<p>A ${ctx}'s length is ${phr.replace(" m ",` ${u} `)}. Its area is ${A} ${u}². Find its dimensions.</p>`,
+        fig:rectSvg(`${q===1?"":q}w ${p>0?"+":M} ${Math.abs(p)}`,"w",`A = ${A} ${u}²`),
+        ans:{type:"num",fields:[{pre:"width =",post:u,label:"width"},{pre:"length =",post:u,label:"length"}],vals:[w,l]},
+        missFn:v=>other&&Math.abs(v[0]-qv(other))<1e-6?"A width can't be negative. That root is inadmissible.":null,
+        fieldMsg:[null,`The width is right. Sub w = ${w} into the length: l = ${q===1?"":q}w ${p>0?"+":M} ${Math.abs(p)}.`],
+        steps:[["Let w be the width. Write the length using w",`l = ${q===1?"":q}w ${p>0?"+":M} ${Math.abs(p)}`],["A = lw",`${A} = (${q===1?"":q}w ${p>0?"+":M} ${Math.abs(p)})(w)`],["Expand",`${A} = ${pstr([q,p,0],"w")}`],[`Subtract ${A} on both sides so one side is 0`,`0 = ${pstr([q,p,-A],"w")}`],
+          ...FS.steps,...zeroSteps(FS,"w"),[`The negative width is inadmissible`,`w = ${w}`],["Find the length",`l = ${q===1?w:q+"("+w+")"} ${p>0?"+":M} ${Math.abs(p)} = ${l}`],["Conclusion",`∴ The width is ${w} ${u} and the length is ${l} ${u}.`]],
+        hint:"Let w be the width and write the length with w. Then A = lw. Move everything to one side and factor."};
+    }
+    if(type==="frame"||type==="frame2"){
+      const W=pick([10,12,15,20,24,30]),Lp=W+pick([4,5,6,8,10]),x=ri(1,L===0?4:6);const T=(Lp+2*x)*(W+2*x);
+      const a=4,b=2*(Lp+W),c=Lp*W-T;const FS=factorSteps(a,b,c,"x","0");if(!FS)continue;const other=FS.roots.find(r=>qv(r)<0);
+      const two=type==="frame2";
+      return{skill:"l7",text:`<p>A ${Lp} cm by ${W} cm photo has a frame of equal width all the way around it. The photo and frame together cover ${T} cm². ${two?"How wide is the frame, and what are the outside dimensions?":"How wide is the frame?"}</p>`,
+        fig:frameSvg(`${Lp} cm`,`${W} cm`),
+        ans:{type:"num",fields:two?[{pre:"frame width =",post:"cm",label:"frame width"},{pre:"outside:",post:"cm",label:"outside length"},{pre:"by",post:"cm",label:"outside width"}]:[{pre:"frame width =",post:"cm",label:"frame width"}],vals:two?[x,Lp+2*x,W+2*x]:[x]},
+        missFn:v=>other&&Math.abs(v[0]-qv(other))<1e-6?"A width can't be negative. That root is inadmissible.":null,
+        steps:[["Let x be the width of the frame. The frame adds x on both sides",`l = ${Lp} + 2x, &nbsp; w = ${W} + 2x`],["A = lw",`${T} = (${Lp} + 2x)(${W} + 2x)`],["Expand with the box",boxH([String(Lp),"+2x"],[String(W),"+2x"],[[String(Lp*W),`+${2*W}x`],[`+${2*Lp}x`,"+4x²"]])],
+          ["Collect like terms",`${T} = 4x² + ${b}x + ${Lp*W}`],[`Subtract ${T} so one side is 0`,`0 = ${pstr([a,b,c])}`],...FS.steps,...zeroSteps(FS,"x"),["The negative root is inadmissible",`x = ${x}`],
+          ...(two?[["Outside dimensions",`l = ${Lp} + 2(${x}) = ${Lp+2*x}, &nbsp; w = ${W} + 2(${x}) = ${W+2*x}`]]:[]),["Conclusion",two?`∴ The frame is ${x} cm wide. The outside is ${Lp+2*x} cm by ${W+2*x} cm.`:`∴ The frame is ${x} cm wide.`]],
+        hint:"Let x be the frame width. The outside length is the photo length + 2x, and the same for the width. Multiply them, set equal to the total area, then factor."};
+    }
+    if(type==="box"||type==="box2"){
+      const W=pick([20,24,30,16,18,28]),Lc=W+pick([4,6,8,10,12]),x=ri(2,Math.floor(W/2)-3);const Bw=W-2*x,Bl=Lc-2*x,B=Bw*Bl;
+      const a=4,b=-2*(Lc+W),c=Lc*W-B;const FS=factorSteps(a,b,c,"x","0");if(!FS)continue;const other=FS.roots.find(r=>!qeq(r,Q(x)));if(!other)continue;
+      const two=type==="box2";
+      return{skill:"l7",text:`<p>A ${Lc} cm by ${W} cm sheet of cardboard has a square of side x cut from each corner. The sides fold up to make an open box. The base of the box must have an area of ${B} cm². What size squares should be cut?${two?" What is the volume of the box?":""}</p>`,
+        fig:boxSvg(`${Lc} cm`,`${W} cm`),
+        ans:{type:"num",fields:two?[{pre:"x =",post:"cm",label:"side of the squares"},{pre:"V =",post:"cm³",label:"volume"}]:[{pre:"x =",post:"cm",label:"side of the squares"}],vals:two?[x,B*x]:[x]},
+        missFn:v=>other&&Math.abs(v[0]-qv(other))<1e-6?`That root is too large: ${W} − 2(${nf(qv(other))}) is negative, so the base can't have that width. It's inadmissible.`:null,
+        steps:[["Cutting x from both ends makes each side 2x shorter",`l = ${Lc} ${M} 2x, &nbsp; w = ${W} ${M} 2x`],["A = lw",`${B} = (${Lc} ${M} 2x)(${W} ${M} 2x)`],["Expand with the box",boxH([String(Lc),`${M}2x`],[String(W),`${M}2x`],[[String(Lc*W),`${M}${2*W}x`],[`${M}${2*Lc}x`,"+4x²"]])],
+          ["Collect like terms",`${B} = 4x² ${M} ${-b}x + ${Lc*W}`],[`Subtract ${B} so one side is 0`,`0 = ${pstr([a,b,c])}`],...FS.steps,...zeroSteps(FS,"x"),[`x = ${nf(qv(other))} is too large (${W} ${M} 2(${nf(qv(other))}) is negative): inadmissible`,`x = ${x}`],
+          ["The base is",`l = ${Lc} ${M} 2(${x}) = ${Bl}, &nbsp; w = ${W} ${M} 2(${x}) = ${Bw}`],...(two?[["Volume = lwh (the height is x)",`V = ${Bl} × ${Bw} × ${x} = ${B*x}`]]:[]),["Conclusion",`∴ Cut ${x} cm squares. The base is ${Bl} cm by ${Bw} cm${two?`, and the volume is ${B*x} cm³`:""}.`]],
+        hint:"Each side of the base is the sheet's side − 2x. Multiply them, set equal to the base area, then factor. One root will be too large."};
+    }
+    /* triangle: base is k more than height */
+    const h=ri(4,14),k=pick([2,3,4,5,6,7,8]);if((h*(h+k))%2)continue;const A=h*(h+k)/2;const FS=factorSteps(1,k,-2*A,"h","0");if(!FS)continue;
+    return{skill:"l7",text:`<p>A triangle's base is ${k} cm longer than its height. Its area is ${A} cm². Find the height and the base.</p>`,
+      ans:{type:"num",fields:[{pre:"height =",post:"cm",label:"height"},{pre:"base =",post:"cm",label:"base"}],vals:[h,h+k]},
+      steps:[["Let h be the height",`base = h + ${k}`],["A = ½bh",`${A} = ${fr(1,2)}(h + ${k})(h)`],["Multiply both sides by 2",`${2*A} = h² + ${k}h`],[`Subtract ${2*A}`,`0 = ${pstr([1,k,-2*A],"h")}`],...FS.steps,...zeroSteps(FS,"h"),["The negative root is inadmissible",`h = ${h}, base = ${h} + ${k} = ${h+k}`],["Conclusion",`∴ The height is ${h} cm and the base is ${h+k} cm.`]],
+      hint:"Area of a triangle = ½ × base × height. Multiply both sides by 2 to clear the ½, then factor."};
+  }
+}
+
+/* =================== L8 optimization =================== */
+function genL8(L){
+  const type=pick(L===0?["sum","wall","fence4","rev"]:L===1?["sum","wall","rev","rev","diff"]:["pens","rev2","profit","diff","wall"]);
+  for(let t=0;t<2000;t++){
+    if(type==="sum"){
+      const S=2*ri(L===0?5:6,L===0?20:40);const n=S/2;
+      return{skill:"l8",text:`<p>Two numbers add to ${S}. What is the largest product they can have?</p>`,
+        ans:{type:"num",fields:[{pre:"numbers:",label:"first number"},{pre:"and",label:"second number"},{pre:"product =",label:"largest product"}],vals:[n,n,n*n],orderFree:true},
+        steps:[["Let x be one number",`the other number is ${S} ${M} x`],["Product",`P = x(${S} ${M} x)`],["Set P = 0 to get the x-intercepts",`0 = x(${S} ${M} x) → x = 0 or x = ${S}`],["The vertex is halfway",`V<sub>x</sub> = ${fr(`0 + ${S}`,2)} = ${n}`],
+          [`Sub x = ${n}`,`V<sub>y</sub> = ${n}(${S} ${M} ${n}) = ${n*n}`],["Conclusion",`∴ The two numbers are ${n} and ${n}, with a product of ${n*n}.`]],hint:"Let x be one number, so the other is (sum − x). Write P = x(sum − x). Its zeros are easy, and the vertex is halfway between them."};
+    }
+    if(type==="diff"){
+      const D=2*ri(3,15);const n=D/2;
+      return{skill:"l8",text:`<p>Two numbers differ by ${D}. What is the smallest product they can have?</p>`,
+        ans:{type:"num",fields:[{pre:"numbers:",label:"first number"},{pre:"and",label:"second number"},{pre:"product =",label:"smallest product"}],vals:[-n,n,-n*n],orderFree:true},
+        steps:[["Let x be the smaller number",`the larger number is x + ${D}`],["Product",`P = x(x + ${D})`],["Set P = 0",`x = 0 or x = ${M}${D}`],["The vertex is halfway (a > 0, so it's a minimum)",`V<sub>x</sub> = ${fr(`0 + (${M}${D})`,2)} = ${M}${n}`],
+          [`Sub x = ${M}${n}`,`P = (${M}${n})(${M}${n} + ${D}) = (${M}${n})(${n}) = ${M}${n*n}`],["Conclusion",`∴ The numbers are ${M}${n} and ${n}, with a product of ${M}${n*n}.`]],hint:"Let x be the smaller number, so the larger is x + the difference. P = x(x + d). The vertex is halfway between the zeros."};
+    }
+    if(type==="fence4"){
+      const P=4*ri(5,30);const s=P/4;
+      return{skill:"l8",text:`<p>A rectangular garden is enclosed by ${P} m of fencing on all four sides. What dimensions give the biggest area?</p>`,fig:rectSvg(`${P/2} ${M} x`,"x"),
+        ans:{type:"num",fields:[{pre:"width =",post:"m",label:"width"},{pre:"length =",post:"m",label:"length"},{pre:"area =",post:"m²",label:"area"}],vals:[s,s,s*s]},
+        steps:[["Let x be the width. Two widths and two lengths use the fence",`2x + 2l = ${P} → l = ${P/2} ${M} x`],["Area",`A = x(${P/2} ${M} x)`],["Set A = 0",`x = 0 or x = ${P/2}`],["The vertex is halfway",`V<sub>x</sub> = ${fr(`0 + ${P/2}`,2)} = ${s}`],[`Sub x = ${s}`,`A = ${s}(${P/2} ${M} ${s}) = ${s*s}`],["Conclusion",`∴ The garden is ${s} m by ${s} m (a square), with an area of ${s*s} m².`]],
+        hint:"Half the fence is one width + one length, so l = (half) − x. Then A = x × l."};
+    }
+    if(type==="wall"){
+      const F=L<2?4*ri(8,40):2*ri(15,60);const x=F/4,l=F/2,A=x*l;
+      return{skill:"l8",text:`<p>A farmer has ${F} m of fencing to make a rectangular pen against a barn wall. The wall forms one side, so only three sides need a fence. What dimensions give the biggest area?</p>`,fig:wallSvg(F),
+        ans:{type:"num",fields:[{pre:"width =",post:"m",label:"width (the two sides touching the wall)"},{pre:"length =",post:"m",label:"length (the side across from the wall)"},{pre:"area =",post:"m²",label:"area"}],vals:[x,l,A]},
+        fieldMsg:[null,`The width is right. The length is ${F} − 2x.`,`Width and length are right. Area = width × length.`],
+        mistakes:[{f:0,val:F/2,msg:"That's the second zero. The best width is halfway between the zeros."}],
+        steps:[["Let x be the width (the two sides touching the wall)",`w = x, &nbsp; l = ${F} ${M} 2x`],["Area",`A = (x)(${F} ${M} 2x)`],["Set A = 0 to get the zeros",`x = 0 &nbsp; or &nbsp; ${F} ${M} 2x = 0 → 2x = ${F} → x = ${F/2}`],["The vertex will maximize the area: halfway between the zeros",`V<sub>x</sub> = ${fr(`0 + ${F/2}`,2)} = ${nf(x)}`],
+          [`Sub x = ${nf(x)}`,`V<sub>y</sub> = ${nf(x)}(${F} ${M} 2(${nf(x)})) = ${nf(x)}(${nf(l)}) = ${nf(A)}`],["Conclusion",`∴ The width is ${nf(x)} m and the length is ${nf(l)} m, giving an area of ${nf(A)} m².`]],
+        hint:`Let x be the width. The fence is x + x + length, so the length is ${F} − 2x. A = x(${F} − 2x). The vertex is halfway between the zeros.`};
+    }
+    if(type==="pens"){
+      const n=pick([2,3,4]),k=n+1,w=ri(5,25),F=2*k*w;const l=F/4,A=w*l;
+      return{skill:"l8",text:`<p>A rectangular enclosure is split into ${n} equal pens by ${n-1} fence${n>2?"s":""} parallel to the width. There are ${F} m of fencing in all. What dimensions of the whole enclosure give the largest total area?</p>`,fig:pensSvg(n),
+        ans:{type:"num",fields:[{pre:"width =",post:"m",label:"width"},{pre:"length =",post:"m",label:"length"},{pre:"area =",post:"m²",label:"area"}],vals:[w,l,A]},
+        steps:[[`Let w be the width. There are ${k} widths and 2 lengths`,`${k}w + 2l = ${F} → l = ${F/2} ${M} ${nf(k/2)}w`],["Area",`A = w(${F/2} ${M} ${nf(k/2)}w)`],["Set A = 0",`w = 0 &nbsp; or &nbsp; ${nf(k/2)}w = ${F/2} → w = ${2*w}`],["The vertex is halfway",`V<sub>x</sub> = ${fr(`0 + ${2*w}`,2)} = ${w}`],
+          ["Length and area",`l = ${F/2} ${M} ${nf(k/2)}(${w}) = ${nf(l)}, &nbsp; A = ${w} × ${nf(l)} = ${nf(A)}`],["Conclusion",`∴ The enclosure should be ${w} m wide and ${nf(l)} m long, for a total area of ${nf(A)} m².`]],
+        hint:"Count the fence pieces: (pens + 1) widths and 2 lengths. Solve for the length, then A = w × l."};
+    }
+    if(type==="rev"||type==="rev2"){
+      const dec=type==="rev2"&&Math.random()<.4;const d=type==="rev2"?pick([1,2,1]):1,k=pick([2,4,5,10,20]),Vx=type==="rev2"?Q(ri(3,19),2):Q(ri(2,10));
+      const p0=d*ri(dec?20:8,dec?50:40);const n0x=qm(k,qa(qm(2,Vx),Q(p0,d)));if(!qint(n0x))continue;const n0=qv(n0x);if(n0>2000||n0<50)continue;
+      const item=pick([["The student council sells hoodies","hoodies"],["A theatre sells tickets","tickets"],["A food truck sells lunch combos","combos"],["A club sells yearbooks","yearbooks"]]);
+      const price=qv(qa(p0,qm(d,Vx))),sold=qv(qs(n0,qm(k,Vx))),R=price*sold;if(price<=0||sold<=0)continue;
+      const z1=-p0/d,z2=n0/k;const money=v=>"$"+(Number.isInteger(v)?v:v.toFixed(2));
+      return{skill:"l8",text:`<p>${item[0]} for $${p0} and sells ${n0} of them. For every $${d} the price goes up, they sell ${k} fewer. What price gives the most revenue, and what is that revenue?</p>`,
+        ans:{type:"num",fields:[{pre:"price = $",label:"best price"},{pre:"revenue = $",label:"maximum revenue"}],vals:[price,R]},
+        mistakes:[{f:0,val:qv(Vx),msg:`x is the number of $${d} increases, not the price. The price is ${p0} + ${d===1?"":d}x.`}],fieldMsg:[null,`The price is right. Revenue = (price)(number sold) = ${money(price)} × ${sold}.`],
+        steps:[[`Let x be the number of $${d} increases`,`price = ${p0} + ${d===1?"":d}x<br>amount sold = ${n0} ${M} ${k}x`],["Revenue = (price)(sold)",`R = (${p0} + ${d===1?"":d}x)(${n0} ${M} ${k}x)`],["Set R = 0 to get the zeros",`${p0} + ${d===1?"":d}x = 0 → x = ${sn(z1)}<br>${n0} ${M} ${k}x = 0 → ${k}x = ${n0} → x = ${nf(z2)}`],
+          ["The vertex is halfway",`V<sub>x</sub> = ${fr(`${sn(z1)} + ${nf(z2)}`,2)} = ${nf(qv(Vx))}`],[`Sub x = ${nf(qv(Vx))}`,`R = (${p0} + ${d===1?nf(qv(Vx)):d+"("+nf(qv(Vx))+")"})(${n0} ${M} ${k}(${nf(qv(Vx))})) = (${nf(price)})(${nf(sold)}) = ${nf(R)}`],
+          ["Conclusion",`∴ The maximum revenue is ${money(R)} at a price of ${money(price)}.`]],
+        hint:`Let x be the number of $${d} increases. Price = ${p0} + ${d===1?"":d}x and sold = ${n0} − ${k}x. R = (price)(sold). Find the zeros; the vertex is halfway.`};
+    }
+    /* profit given in standard form */
+    const a=pick([-1,-2,-3,-4,-5]),r1=ri(2,8),r2=r1+2*ri(2,8);const b=-a*(r1+r2),c=a*r1*r2;const vx=(r1+r2)/2,vy=qv(evalQ([a,b,c],Q(vx)));
+    const FS=factorSteps(a,b,c,"x","0");if(!FS)continue;
+    return{skill:"l8",text:`<p>A craft stall's daily profit, in dollars, is P = ${pstr([a,b,c])}, where x is the price of a bracelet in dollars. What price gives the maximum profit, and what is it?</p>`,
+      ans:{type:"num",fields:[{pre:"price = $",label:"best price"},{pre:"profit = $",label:"maximum profit"}],vals:[vx,vy]},
+      steps:[["Set P = 0 to find the break-even prices",`0 = ${pstr([a,b,c])}`],...FS.steps,["Set each factor equal to 0",`x = ${r1} &nbsp; or &nbsp; x = ${r2}`],["The best price is halfway",`V<sub>x</sub> = ${fr(`${r1} + ${r2}`,2)} = ${vx}`],[`Sub x = ${vx}`,`P = ${subS([a,b,c],Q(vx))} = ${vy}`],["Conclusion",`∴ A price of $${vx} gives the maximum profit, $${vy}.`]],
+      hint:"Factor to find the break-even prices (P = 0). The best price is halfway between them."};
+  }
+}
+
+/* =================== L9 modelling =================== */
+function genL9(L){
+  const type=pick(L===0?["archeq","archeq","table"]:L===1?["corner","fountain","table","archeq"]:["widest","fountain2","tableland","corner"]);
+  for(let t=0;t<2000;t++){
+    if(type==="archeq"||type==="corner"||type==="widest"){
+      const W=pick([8,10,12,14,16,20]),H=pick([4,5,6,8,10,12].filter(x=>x<W+2));const hh=W/2,a=Q(-H,hh*hh);
+      const what=pick(["tunnel entrance","footbridge","greenhouse roof","barn door frame"]);
+      const intro=`<p>A ${what} is a parabolic arch ${W} m wide at the ground and ${H} m high in the middle. Put the origin at the left end of the base.</p>`;
+      const eqSteps=[["Sketch: the zeros are (0, 0) and ("+W+", 0), and the vertex is in the middle",`vertex (${hh}, ${H})`],["Vertex form",`y = a(x ${M} ${hh})² + ${H}`],["Sub (0, 0) to get a",`0 = a(0 ${M} ${hh})² + ${H}`],[`Subtract ${H}`,`${M}${H} = ${hh*hh}a`],[`Divide by ${hh*hh}`,`a = ${fh(a)}`]];
+      if(type==="archeq"){
+        return{skill:"l9",text:intro+`<p>Write the equation of the arch in vertex form.</p>`,fig:archSvg(W,H),ans:exprAns("vertex","x",[qv(a)===0?0:a,qm(qm(-2,a),hh),qa(qm(a,hh*hh),H)].map(toQ),vfA(a,hh,H,"x")),
+          steps:eqSteps.concat([["Equation",`y = ${vfS(a,Q(hh),Q(H),"x")}`]]),hint:"The vertex is in the middle of the base, at the top. Write y = a(x − h)² + k, then sub (0, 0) to find a."};
+      }
+      if(type==="corner"){
+        const w=pick([2.5,3,3.5,4,5,6].filter(x=>x<W-2)),xc=hh-w/2;const yc=qv(qa(qm(a,(xc-hh)**2),H));const th=Math.round((yc+pick([-.6,-.4,-.3,.3,.5,.8]))*10)/10;if(th<=1.5||th>H-0.3||Math.abs(yc-th)<.15)continue;const fits=yc>th;
+        return{skill:"l9",text:intro+`<p>A truck ${w} m wide and ${nf(th)} m tall drives down the centre. How high is the arch above the truck's corner? Will the truck fit? Round to 2 decimal places.</p>`,fig:archSvg(W,H,{truck:[w,th],at:xc}),
+          ans:{type:"num",fields:[{pre:"height at the corner =",post:"m",label:"height of the arch at the truck's corner",round:true}],vals:[yc]},
+          mistakes:[{f:0,val:qv(qa(qm(a,(w/2-hh)**2),H)),msg:"Check x: the truck's corner is half the truck's width from the centre, so x = "+nf(xc)+"."}],
+          steps:eqSteps.concat([["Equation",`y = ${vfS(a,Q(hh),Q(H),"x")}`],[`The truck is centred at x = ${hh}, so its corner is at x = ${hh} ${M} ${nf(w/2)} = ${nf(xc)}`,`y = ${fh(a)}(${nf(xc)} ${M} ${hh})² + ${H}`],["Calculate",`y = ${f2(yc)}`],["Compare with the truck",`${f2(yc)} m ${fits?">":"<"} ${nf(th)} m`],["Conclusion",`∴ The arch is ${f2(yc)} m high at the corner, so the truck ${fits?"fits":"does not fit"}.`]]),
+          hint:`Write the arch's equation first. Then check the height at the truck's corner, x = ${nf(xc)}, not at the centre.`,winNote:`The truck ${fits?"fits":"does not fit"} (${fits?"it has "+f2(yc-th)+" m to spare":"it is "+f2(th-yc)+" m too tall"}).`};
+      }
+      /* widest truck at a given height */
+      const nice=Math.random()<.6;let th,half;
+      if(nice){half=pick([1,1.5,2,2.5,3,3.5,4].filter(x=>x<hh));th=qv(qa(qm(a,half*half),H));if(th<=1.5||Math.abs(th*10-Math.round(th*10))>1e-6)continue}else{th=pick([2,2.5,3,3.5,4,4.5,5].filter(x=>x<H-0.5));half=Math.sqrt((th-H)/qv(a))}
+      if(!th)continue;const width=2*half;
+      return{skill:"l9",text:intro+`<p>How wide could a truck be if it is ${nf(th)} m tall and drives down the centre?${nice?"":" Round to 2 decimal places."}</p>`,fig:archSvg(W,H),
+        ans:{type:"num",fields:[{pre:"width =",post:"m",label:"widest truck",round:!nice}],vals:[width]},
+        mistakes:[{f:0,val:half,msg:"That's half the width (from the centre to one side). The truck spans both sides, so double it."},{f:0,val:hh+half,msg:"That's an x-value on the arch. The width is the distance between the two x-values."}],
+        steps:eqSteps.concat([["Equation",`y = ${vfS(a,Q(hh),Q(H),"x")}`],[`Set y = ${nf(th)}`,`${nf(th)} = ${fh(a)}(x ${M} ${hh})² + ${H}`],[`Subtract ${H}, then divide by ${fh(a)}`,`${nf((th-H)/qv(a))} = (x ${M} ${hh})²`],["Square root both sides (±)",`±${nice?nf(half):f2(half)} = x ${M} ${hh}`],
+          [`Add ${hh}`,`x₁ = ${hh} ${M} ${nice?nf(half):f2(half)} = ${nice?nf(hh-half):f2(hh-half)}, &nbsp; x₂ = ${hh} + ${nice?nf(half):f2(half)} = ${nice?nf(hh+half):f2(hh+half)}`],["The width is the distance between them",`${nice?nf(hh+half):f2(hh+half)} ${M} ${nice?nf(hh-half):f2(hh-half)} = ${nice?nf(width):f2(width)}`],["Conclusion",`∴ The truck can be ${nice?nf(width):f2(width)} m wide.`]]),
+        hint:`Write the equation, then set y = ${nf(th)} and solve with square roots. The width is the distance between the two x-values.`};
+    }
+    if(type==="fountain"||type==="fountain2"){
+      const nice=type==="fountain";const p=pick([1,1.5,2,2.5,3]);let y0,k;
+      if(nice){const m=pick([2,3,4]);/* land = p + p·m  → k/(k − y0) = m² */y0=pick([0.5,0.8,1,1.2,1.5,0.6]);k=y0*m*m/(m*m-1);if(Math.abs(k*100-Math.round(k*100))>1e-9||k>8)continue;k=Math.round(k*100)/100}else{y0=pick([0.5,0.8,1,1.2]);const aa=pick([0.4,0.5,0.6,0.8,1.2,1.5]);k=Math.round((y0+aa*p*p)*100)/100;if(k>6.5)continue;if(isSq(Math.round(k/aa*1e6)/1e6))continue}
+      const a=(y0-k)/(p*p),land=p+Math.sqrt(-k/a);if(nice&&Math.abs(land*100-Math.round(land*100))>1e-6)continue;
+      const aQ=qd(qs(decQ(String(y0)),decQ(String(k))),decQ(String(p*p)));const kd=qd(decQ(String(-k)),aQ);
+      return{skill:"l9",text:`<p>Water leaves a fountain nozzle ${nf(y0)} m above the ground. It reaches a maximum height of ${nf(k)} m at a horizontal distance of ${nf(p)} m from the nozzle. How far from the nozzle does the water land?${nice?"":" Round to 2 decimal places."}</p>`,fig:fountainSvg(y0,p,k,land),
+        ans:{type:"num",fields:[{pre:"distance =",post:"m",label:"distance from the nozzle",round:!nice}],vals:[land]},
+        mistakes:[{f:0,val:p-Math.sqrt(-k/a),msg:"That x-value is behind the nozzle (negative), so it's inadmissible."}],
+        steps:[["Sketch: the vertex is the maximum",`(h, k) = (${nf(p)}, ${nf(k)}) → y = a(x ${M} ${nf(p)})² + ${nf(k)}`],[`Sub the nozzle (0, ${nf(y0)}) to get a`,`${nf(y0)} = a(0 ${M} ${nf(p)})² + ${nf(k)}`],[`Subtract ${nf(k)}, then divide by ${nf(p*p)}`,`${nf(y0-k)} = ${nf(p*p)}a → a = ${fh(aQ)}`],
+          ["It lands when y = 0",`0 = ${fh(aQ)}(x ${M} ${nf(p)})² + ${nf(k)}`],[`Subtract ${nf(k)}, then divide by ${fh(aQ)}`,`${toQ(kd).d<=12?fh(kd):f2(qv(kd))} = (x ${M} ${nf(p)})²`],["Square root both sides (±)",`±${f2(Math.sqrt(qv(kd)))} = x ${M} ${nf(p)}`],
+          [`Add ${nf(p)}`,`x₁ = ${f2(p-Math.sqrt(qv(kd)))} (inadmissible), &nbsp; x₂ = ${f2(land)}`],["Conclusion",`∴ The water lands ${nice?nf(land):f2(land)} m from the nozzle.`]],
+        hint:"Use vertex form with the maximum as the vertex. Sub the nozzle point (0, height) to find a. Then set y = 0 and square root both sides."};
+    }
+    /* table of values every second */
+    const a=pick([-5,-5,-4,-3,-2]),half=Math.random()<.5,p=half?2.5:2,h0=ri(1,12);const k=h0-a*p*p;const hs=[0,1,2,3,4].map(x=>a*(x-p)**2+k);if(hs.some(v=>v<0||Math.abs(v-Math.round(v))>1e-9))continue;
+    const d1=hs.slice(1).map((v,i)=>v-hs[i]),d2=d1.slice(1).map((v,i)=>v-d1[i]);const eq=vfD(a,p,k,"t");
+    const tbl=TBL([0,1,2,3,4].map(x=>[x,hs[x]]),["t (s)","h (m)"]);
+    const base=[["Find the first and second differences",`first: ${d1.map(sn).join(", ")}<br>second: ${d2.map(sn).join(", ")}`],["The second differences are the same, so a = (second difference) ÷ 2! = (second difference) ÷ 2",`${sn(d2[0])} = a(2!) → a = ${sn(a)}`],
+      [half?"t = 2 and t = 3 have the same height, so the vertex is halfway":"The heights are the same on both sides of t = 2",half?`V<sub>x</sub> = ${fr("2 + 3",2)} = 2.5`:`V<sub>x</sub> = ${fr("1 + 3",2)} = 2`],["Sub a, h and the point (0, "+h0+") to get k",`${h0} = ${sn(a)}(0 ${M} ${nf(p)})² + k → ${h0} = ${nf(a*p*p)} + k → k = ${nf(k)}`]];
+    if(type==="table")return{skill:"l9",text:`<p>An object's height was measured every second. Write the equation in vertex form.</p>${tbl}`,ans:exprAns("vertex","t",[a,-2*a*p,a*p*p+k].map(x=>decQ(String(x))),vfA(Q(a),decQ(String(p)),decQ(String(k)),"t"),"h ="),
+      steps:base.concat([["Equation",`h = ${eq}`]]),hint:"The second differences give a: a = second difference ÷ 2. Find the vertex time from two equal heights, then sub a point to get k."};
+    const land=p+Math.sqrt(-k/a);
+    return{skill:"l9",text:`<p>A ball's height was measured every second. Write the equation, then find when the ball lands. Round to 2 decimal places.</p>${tbl}`,
+      ans:{type:"num",fields:[{pre:"lands at t =",post:"s",label:"landing time",round:true}],vals:[land]},
+      steps:base.concat([["Equation",`h = ${eq}`],["It lands when h = 0",`0 = ${eq}`],[`Subtract ${nf(k)}, then divide by ${sn(a)}`,`${nf(-k/a)} = (t ${M} ${nf(p)})²`],["Square root both sides (±)",`±${f2(Math.sqrt(-k/a))} = t ${M} ${nf(p)}`],[`Add ${nf(p)}`,`t₁ = ${f2(p-Math.sqrt(-k/a))} (inadmissible), &nbsp; t₂ = ${f2(land)}`],["Conclusion",`∴ The ball lands after ${f2(land)} s.`]]),
+      hint:"Get a from the second differences, the vertex from two equal heights, and k by subbing (0, h). Then set h = 0 and square root both sides."};
+  }
+}
+
+/* =================== L10 mixed problems =================== */
+function genL10(L){const k=pick(["l6","l7","l8","l9"]);const q=GEN[k](L);q.mixed=true;return q}
+
+const GEN={l1:genL1,l2:genL2,l3:genL3,l4:genL4,l5:genL5,l6:genL6,l7:genL7,l8:genL8,l9:genL9,l10:genL10};
+/* =================== checking =================== */
+function parseNum(s){
+  if(s==null)return null;
+  s=String(s).trim().toLowerCase().replace(/[−–—]/g,"-").replace(/\s+/g,"").replace(/^[a-z∠θ⊥()]+=/,"").replace(/(°|º|degrees|deg|units?|km|cm|mm|m)$/,"");
+  if(s==="")return null;
+  s=s.replace(/squareroot|sqrt|root/g,"√").replace(/[*×·]/g,"");
+  let m=s.match(/^(-)?(\d+)?√\(?(\d+)\)?$/);
+  if(m){const k=m[2]?parseInt(m[2],10):1,r=parseInt(m[3],10);return{v:(m[1]?-1:1)*k*Math.sqrt(r),exact:true,root:{k,r},form:`${m[1]?M:""}${k===1?"":k}√${r}`}}
+  if(/^-?\d+(\.\d+)?$/.test(s)||/^-?\.\d+$/.test(s)){const dp=(s.split(".")[1]||"").length;return{v:parseFloat(s),exact:dp===0,dp,form:s.replace("-",M)}}
+  m=s.match(/^(-?\d+)\/(-?\d+)$/);if(m&&+m[2]!==0)return{v:+m[1]/+m[2],exact:true,frac:true,form:`${m[1]}/${m[2]}`.replace(/-/g,M)};
+  return{bad:true};
+}
+function okField(p,t,fd){
+  if(fd&&fd.round)return Math.abs(p.v-t)<=(p.dp>=2?0.011:0.051);
+  if(p.exact)return Math.abs(p.v-t)<1e-6;
+  return Math.abs(p.v-t)<=(p.dp>=2?0.006:0.051);
+}
+const nearV=(p,t)=>Math.abs(p.v-t)<=(p.exact?1e-6:0.051);
+function noteFor(p,t,fd,val){
+  if(fd&&fd.rad&&!isSq(fd.rad)){if(!p.exact)return `The exact answer is ${radS(fd.rad)}.`;if(p.root&&p.form.replace(M,"")!==radS(fd.rad))return `Simplified, that's ${radS(fd.rad)}.`}
+  if(val&&typeof val!=="number"&&val.d!==1&&!p.exact)return `As a fraction, that's ${fa(val)}.`;
+  return "";
+}
+function check(q,input){
+  const A=q.ans;
+  if(A.type==="expr")return checkExpr(q,input[0]);
+  if(A.type==="choice"){if(input===A.correct)return{s:"ok"};return{s:"miss",msg:A.why[input]||"Check your work and try again."}}
+  const ps=input.map(parseNum);
+  if(ps.some(p=>!p))return{s:"empty",msg:A.fields.length>1?"Fill in every box first.":"Type an answer first."};
+  if(ps.some(p=>p.bad))return{s:"empty",msg:"Use a number like 7, −3, 2/3, 4.5 or 5√2."};
+  const T=A.vals.map(qv);
+  const okAt=(i,j)=>okField(ps[i],T[j],A.fields[j]);
+  let ok=ps.map((p,i)=>okAt(i,i)),order=[0,1,2,3];
+  if(A.pairs){if(!ok.every(Boolean)&&[2,3,0,1].every((j,i)=>okAt(i,j))){order=[2,3,0,1];ok=[true,true,true,true]}}
+  if(A.orderFree&&!ok.every(Boolean)&&okAt(0,1)&&okAt(1,0)){order=[1,0,2,3];ok=ps.map((p,i)=>i<2?true:okAt(i,i))}
+  if(ok.every(Boolean)){const notes=[...new Set(ps.map((p,i)=>noteFor(p,T[order[i]],A.fields[order[i]],A.vals[order[i]])).filter(Boolean))];return{s:"ok",note:notes.join(" ")}}
+  if(A.pairs){const p1=okAt(0,0)&&okAt(1,1)||okAt(0,2)&&okAt(1,3),p2=okAt(2,2)&&okAt(3,3)||okAt(2,0)&&okAt(3,1);
+    if(p1!==p2)return{s:"miss",msg:"One of your points is right. Check the other one: sub its x into the line to get y.",ok:[p1,p1,p2,p2]};}
+  if(q.missFn){const m=q.missFn(ps.map(p=>p.v));if(m)return{s:"miss",msg:m,ok}}
+  for(const mk of q.mistakes||[]){const f=mk.f||0;if(!ok[f]&&ps[f]&&nearV(ps[f],qv(mk.val))&&!okField({v:qv(mk.val),exact:true},T[f],A.fields[f]))return{s:"miss",msg:mk.msg,ok}}
+  if(q.fieldMsg){const w=ok.map((o,i)=>o?-1:i).filter(i=>i>=0);if(w.length===1&&q.fieldMsg[w[0]])return{s:"miss",msg:q.fieldMsg[w[0]],ok}}
+  const close=ps.findIndex((p,i)=>!ok[i]&&Math.abs(p.v-T[i])<=Math.max(0.06,Math.abs(T[i])*0.015));
+  if(close>=0)return{s:"miss",msg:"Very close. Check your rounding: keep the full calculator value until the end, then round to 2 decimal places.",ok};
+  return{s:"miss",msg:"Check each step of your work.",ok};
+}
+function correctInput(q){const A=q.ans;if(A.type==="choice")return A.correct;if(A.type==="expr")return[A.answer];
+  return A.vals.map((v,i)=>{const fd=A.fields[i];if(fd.rad)return radS(fd.rad);if(typeof v!=="number")return fa(v);if(Number.isInteger(v))return String(v);return v.toFixed(2)})}
+
+
+/* =================== figures (theme-aware) =================== */
+const PAL={light:{ink:"#15233b",dim:"#8391a8",pen:"#1f4fb0",line:"#c25a12",grid:"#dbe2ed",axis:"#56637a",label:"#56637a",bg:"#ffffff",fill:"rgba(31,79,176,.08)",dot:"#15233b",hl:"rgba(255,214,0,.55)"},
+  dark:{ink:"#e5ebf4",dim:"#8b97ab",pen:"#8db0ff",line:"#ffb24a",grid:"#283344",axis:"#9ba8bc",label:"#9ba8bc",bg:"#161e2a",fill:"rgba(141,176,255,.12)",dot:"#ffe066",hl:"rgba(255,214,0,.32)"}};
+function isDark(){const t=document.documentElement.getAttribute("data-theme");if(t==="dark")return true;if(t==="light")return false;return !!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)}
+const FONT='"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif';
+let FC=PAL.light;
+function setCanvas(cv,W,H){const dpr=Math.min(3,window.devicePixelRatio||1);if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}cv.style.maxWidth=W+"px";const c=cv.getContext("2d");c.setTransform(dpr,0,0,dpr,0,0);c.fillStyle=FC.bg;c.fillRect(0,0,W,H);c.lineCap="round";c.lineJoin="round";return c}
+function drawFig(cv,fig){FC=isDark()?PAL.dark:PAL.light;if(fig.type==="grid")return drawGrid(cv,fig);return drawGeo(cv,fig)}
+function drawGrid(cv,fig){
+  const W=Math.round(clamp((cv.parentElement&&cv.parentElement.clientWidth)||420,280,440)),pad=30;const [x0,x1]=fig.x,[y0,y1]=fig.y;const s=(W-2*pad)/(x1-x0);const H=Math.round((y1-y0)*s+2*pad);
+  const X=x=>pad+(x-x0)*s,Y=y=>H-pad-(y-y0)*s;const c=setCanvas(cv,W,H);
+  c.strokeStyle=FC.grid;c.lineWidth=1;c.beginPath();
+  for(let i=x0;i<=x1+1e-9;i+=fig.gs){c.moveTo(X(i),Y(y0));c.lineTo(X(i),Y(y1))}for(let j=y0;j<=y1+1e-9;j+=fig.gs){c.moveTo(X(x0),Y(j));c.lineTo(X(x1),Y(j))}c.stroke();
+  const hasX=y0<=0&&y1>=0,hasY=x0<=0&&x1>=0;
+  c.strokeStyle=FC.axis;c.lineWidth=2;c.beginPath();if(hasY){c.moveTo(X(0),Y(y0));c.lineTo(X(0),Y(y1))}if(hasX){c.moveTo(X(x0),Y(0));c.lineTo(X(x1),Y(0))}c.stroke();
+  c.font=`12px ${FONT}`;c.fillStyle=FC.label;const ay=hasX?0:y0,ax=hasY?0:x0;const ls=fig.ls;
+  c.textAlign="center";c.textBaseline="top";for(let i=Math.ceil(x0/ls)*ls;i<=x1;i+=ls){if(i===0&&hasY)continue;if(i===x0||i===x1)continue;c.fillText(sn(i),X(i),Y(ay)+4)}
+  c.textAlign="right";c.textBaseline="middle";for(let j=Math.ceil(y0/ls)*ls;j<=y1;j+=ls){if(j===0&&hasX)continue;if(j===y0||j===y1)continue;c.fillText(sn(j),X(ax)-5,Y(j))}
+  if(hasX&&hasY){c.textAlign="right";c.textBaseline="top";c.fillText("0",X(0)-3,Y(0)+3)}
+  c.save();c.beginPath();c.rect(X(x0),Y(y1),X(x1)-X(x0),Y(y0)-Y(y1));c.clip();
+  for(const ci of fig.circles||[]){c.strokeStyle=FC.pen;c.lineWidth=2.5;c.setLineDash(ci.dash?[7,6]:[]);c.beginPath();c.arc(X(ci.h),Y(ci.k),ci.r*s,0,2*Math.PI);c.stroke();c.setLineDash([])}
+  if(fig.parab){const {a,p,q}=fig.parab;c.strokeStyle=FC.pen;c.lineWidth=2.5;c.beginPath();let first=true;for(let x=x0;x<=x1;x+=(x1-x0)/200){const y=a*(x-p)*(x-q);if(first){c.moveTo(X(x),Y(y));first=false}else c.lineTo(X(x),Y(y))}c.stroke()}
+  for(const l of fig.lines||[]){c.strokeStyle=FC.line;c.lineWidth=2.5;c.beginPath();c.moveTo(X(x0),Y(l.m*x0+l.b));c.lineTo(X(x1),Y(l.m*x1+l.b));c.stroke()}
+  if(fig.legs){c.setLineDash([5,5]);c.strokeStyle=FC.dim;c.lineWidth=2;c.beginPath();fig.legs.forEach((p,i)=>i?c.lineTo(X(p[0]),Y(p[1])):c.moveTo(X(p[0]),Y(p[1])));c.stroke();c.setLineDash([])}
+  for(const pl of fig.polys||[]){c.beginPath();pl.forEach((p,i)=>i?c.lineTo(X(qv(p[0])),Y(qv(p[1]))):c.moveTo(X(qv(p[0])),Y(qv(p[1]))));c.closePath();c.fillStyle=FC.fill;c.fill();c.strokeStyle=FC.pen;c.lineWidth=2.5;c.stroke()}
+  for(const sg of fig.segs||[]){c.strokeStyle=FC.line;c.lineWidth=2.5;c.setLineDash(fig.polys&&fig.polys.length?[6,5]:[]);c.beginPath();c.moveTo(X(qv(sg[0][0])),Y(qv(sg[0][1])));c.lineTo(X(qv(sg[1][0])),Y(qv(sg[1][1])));c.stroke();c.setLineDash([])}
+  c.restore();
+  const pts=fig.pts||[];const cx0=pts.reduce((a,p)=>a+qv(p.x),0)/(pts.length||1),cy0=pts.reduce((a,p)=>a+qv(p.y),0)/(pts.length||1);
+  for(const p of pts){const px=X(qv(p.x)),py=Y(qv(p.y));c.fillStyle=FC.dot;c.beginPath();c.arc(px,py,4.5,0,7);c.fill();
+    if(p.label){let dx=qv(p.x)-cx0,dy=qv(p.y)-cy0;const L=Math.hypot(dx,dy);if(L<1e-6||pts.length<3){dx=-.7;dy=.7}else{dx/=L;dy/=L}
+      c.font=`700 18px ${FONT}`;c.textAlign="center";c.textBaseline="middle";c.lineWidth=4;c.strokeStyle=FC.bg;const tx=clamp(px+dx*16,10,W-10),ty=clamp(py-dy*16,10,H-10);c.strokeText(p.label,tx,ty);c.fillStyle=FC.ink;c.fillText(p.label,tx,ty)}}
+}
+
+/* =================== page =================== */
+const TAG={l1:"Factoring with a ≠ 1",l2:"Solving for roots",l3:"Intercepts & roots",l4:"Vertex by symmetry",l5:"Completing the square",l6:"Height & time",l7:"Geometry problems",l8:"Optimization",l9:"Modelling",l10:"Mixed problems"};
+const RULE={l1:"M: a × c · A: b · ax² top left, c bottom right · GCF of row 1",l2:"Get 0 on one side · factor · if A × B = 0, then A = 0 or B = 0",l3:"x-intercepts: set y = 0 · y-intercept: set x = 0",l4:"Factor · zeros · Vx = (x₁ + x₂)/2 · sub Vx to get Vy",l5:"Factor a out of the first two terms · split b in half · add and subtract the corner",l6:"Start: t = 0 · max: the vertex · lands: h = 0 · reject negative times",l7:"Sketch · let x be … · A = lw · reject inadmissible roots",l8:"Write it in factored form · zeros · the vertex is halfway between them",l9:"Sketch · y = a(x − h)² + k · sub a point to get a",l10:"Read carefully: which kind of problem is it?"};
+const SKILLS=Object.keys(TAG);
+const MIXPOOL=["l1","l2","l3","l4","l5","l6","l7","l8","l9"];
+const LEVELNOTES=["Support: prime a-values, friendly numbers and one step at a time.","On track: like the questions on your worksheets.","Challenge: common factors first, special products, fractions, square roots with decimals, and multi-step problems."];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let skill=store.get("u6.skill","l1"),level=store.get("u6.level",1);
+if(!SKILLS.includes(skill)&&skill!=="mixed")skill="l1";if(![0,1,2].includes(level))level=1;
+const stats={first:0,done:0,streak:0};
+let q=null,attempts=0,revealed=false,finished=false,choice=null;
+const figEl=$("fig");
+const redraw=()=>{if(q&&q.fig&&q.fig.type!=="svg"&&!$("figwrap").hidden)drawFig(figEl,q.fig)};
+window.__u6={GEN,check,correctInput,parseNum,parseExpr,checkExpr};
+
+function setPressed(){
+  document.querySelectorAll("#skills button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.skill===skill)));
+  document.querySelectorAll("#levels button").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.level===level)));
+  $("levelNote").textContent=LEVELNOTES[level];
+}
+function newQ(){
+  const k=skill==="mixed"?pick(MIXPOOL):skill;
+  q=GEN[k](level);window.__q=q;attempts=0;revealed=false;finished=false;choice=null;
+  $("qtag").textContent=TAG[q.skill]+(skill==="mixed"?" · mixed review":skill==="l10"?" · mixed problems":"");
+  $("rule").textContent=RULE[q.skill];
+  $("prompt").innerHTML=q.text;
+  const A=q.ans,f=$("answer");
+  if(A.type==="num"){
+    const hasRad=A.fields.some(fd=>fd.rad);
+    f.innerHTML=A.fields.map((fd,i)=>`<span class="fld">${fd.pre?`<span class="pre">${fd.pre}</span>`:""}<input id="a${i}" aria-label="${esc(fd.label)}" inputmode="text" spellcheck="false" autocomplete="off" autocapitalize="off">${fd.post?`<span>${fd.post}</span>`:""}</span>`).join("")
+      +(hasRad?`<span class="keys"><button type="button" class="key" data-ins="√" aria-label="Type square root">√</button></span><p class="preview" id="pv">Type an exact root like 3√5 (√ button or sqrt), or a decimal.</p>`:"");
+  }else if(A.type==="expr"){
+    f.innerHTML=`<span class="fld"><span class="pre">${A.pre}</span><input id="a0" class="expr" aria-label="your answer" inputmode="text" spellcheck="false" autocomplete="off" autocapitalize="off"></span><span class="keys"><button type="button" class="key" data-ins="²" aria-label="Type squared">x²</button><button type="button" class="key" data-ins="(" aria-label="Type an open bracket">(</button><button type="button" class="key" data-ins=")" aria-label="Type a close bracket">)</button></span><p class="preview" id="pv">${A.form==="factored"?`Type it like (2${A.v} + 1)(${A.v} − 3).`:`Type it like 3(${A.v} − 2)² − 11.`}</p>`;
+  }else f.innerHTML=`<div class="choices" role="radiogroup" aria-label="Answer choices">${A.opts.map((o,i)=>`<button type="button" class="opt" role="radio" aria-checked="false" data-i="${i}"><span class="key">${"ABCDEF"[i]}</span><span>${esc(o)}</span></button>`).join("")}</div>`;
+  if(q.fig){$("figwrap").hidden=false;$("figalt").textContent=q.alt||"";const sv=q.fig.type==="svg";$("svgfig").hidden=!sv;figEl.hidden=sv;if(sv)$("svgfig").innerHTML=q.fig.html;else redraw()}else $("figwrap").hidden=true;
+  $("fb").innerHTML="";$("steps").hidden=true;$("steps").innerHTML="";
+  $("checkBtn").disabled=false;$("stepsBtn").textContent="Show steps";
+}
+function fb(type,title,msg){$("fb").innerHTML=`<div class="feedback ${type}"><strong>${title}</strong>${msg||""}</div>`}
+function mark(id,ok){const el=$(id);if(el){el.classList.toggle("ok",ok);el.classList.toggle("no",!ok)}}
+function showSteps(){
+  revealed=true;
+  const items=q.steps.map((s,i)=>`<li><span class="why">${s[0]}</span>${s[1]?`<span class="work${i===q.steps.length-1?" final":""}">${s[1]}</span>`:""}</li>`).join("");
+  $("steps").innerHTML=`<h2>Worked steps</h2><ol>${items}</ol>`;$("steps").hidden=false;$("stepsBtn").textContent="Steps shown";
+}
+function updateScore(){$("sFirst").textContent=stats.first;$("sDone").textContent=stats.done;$("sStreak").textContent=stats.streak}
+function win(extra){
+  if(!finished){finished=true;stats.done++;if(attempts===0&&!revealed){stats.first++;stats.streak++}else stats.streak=0;updateScore();}
+  const praise=attempts===0&&!revealed?pick(["Correct!","Nailed it.","That's right.","Correct, first try."]):"Correct!";
+  fb("good",praise,extra||"");$("checkBtn").disabled=true;
+  $("answer").querySelectorAll("input,.opt,.key").forEach(el=>el.disabled=true);
+  $("nextBtn").focus({preventScroll:true});
+}
+function miss(msg){attempts++;fb("bad","Not quite.",msg+(attempts>=2&&!revealed?" You can also press Show steps.":""))}
+function doCheck(){
+  if(finished)return;const A=q.ans;
+  if(A.type==="choice"){
+    if(choice===null)return fb("hint","Pick an answer first.","Click one of the choices, then press Check.");
+    const r=check(q,choice),b=$("answer").querySelector(`.opt[data-i="${choice}"]`);
+    if(r.s==="ok"){b.classList.add("ok");return win("")}
+    b.classList.add("no");b.disabled=true;b.setAttribute("aria-checked","false");choice=null;return miss(r.msg);
+  }
+  const ins=A.fields.map((_,i)=>$("a"+i));const r=check(q,ins.map(i=>i.value));
+  if(r.s==="empty"){const blank=ins.some(i=>!i.value.trim());return fb("hint",blank?(ins.length>1?"Fill in every box.":"Type your answer first."):"I can't read that number.",r.msg)}
+  if(r.s==="ok"){ins.forEach(i=>mark(i.id,true));return win([r.note,q.winNote].filter(Boolean).join(" "))}
+  if(r.ok&&!A.orderFree&&!A.pairs)ins.forEach((inp,k)=>mark(inp.id,!!r.ok[k]));else ins.forEach(inp=>mark(inp.id,false));
+  return miss(r.msg);
+}
+function preview(e){const pv=$("pv");if(!pv||!q)return;const inp=e&&e.target&&e.target.tagName==="INPUT"?e.target:null;if(!inp)return;const v=inp.value.trim();if(!v)return;if(q.ans.type==="expr"){pv.innerHTML=`You typed: <b>${esc(prettyExpr(v))}</b>`;return}const r=parseNum(v);pv.innerHTML=r&&!r.bad?`You typed: <b>${esc(r.form)}</b>`:`You typed: ${esc(v)}`}
+let lastInput=null;
+$("answer").addEventListener("focusin",e=>{if(e.target.tagName==="INPUT")lastInput=e.target});
+$("answer").addEventListener("input",preview);
+$("skills").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;skill=b.dataset.skill;store.set("u6.skill",skill);setPressed();newQ();});
+$("levels").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;level=+b.dataset.level;store.set("u6.level",level);setPressed();newQ();});
+$("checkBtn").addEventListener("click",doCheck);
+$("answer").addEventListener("submit",e=>{e.preventDefault();doCheck();});
+$("answer").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.tagName==="INPUT"){e.preventDefault();doCheck();}});
+$("answer").addEventListener("mousedown",e=>{if(e.target.closest(".key"))e.preventDefault()});
+$("answer").addEventListener("click",e=>{
+  const kb=e.target.closest(".key[data-ins]");if(kb){const inp=lastInput||$("a0");if(!inp||finished)return;const v=kb.dataset.ins,a0=inp.selectionStart??inp.value.length,b0=inp.selectionEnd??a0;
+    inp.value=inp.value.slice(0,a0)+v+inp.value.slice(b0);inp.focus();inp.setSelectionRange(a0+v.length,a0+v.length);preview({target:inp});return}
+  const b=e.target.closest(".opt");if(!b||b.disabled||finished)return;choice=+b.dataset.i;
+  $("answer").querySelectorAll(".opt").forEach(o=>o.setAttribute("aria-checked",String(o===b)));});
+document.addEventListener("keydown",e=>{
+  if(!q||q.ans.type!=="choice"||finished)return;if(e.target.closest&&e.target.closest("input"))return;
+  const i="abcdef".indexOf(e.key.toLowerCase());
+  if(i>=0&&i<q.ans.opts.length){const b=$("answer").querySelector(`.opt[data-i="${i}"]`);if(b&&!b.disabled){choice=i;$("answer").querySelectorAll(".opt").forEach(o=>o.setAttribute("aria-checked",String(o===b)));}}
+  else if(e.key==="Enter"&&choice!==null&&!(e.target.closest&&e.target.closest("button"))){e.preventDefault();doCheck();}
+});
+$("hintBtn").addEventListener("click",()=>fb("hint","Hint",q.hint));
+$("stepsBtn").addEventListener("click",()=>{showSteps();if(!finished){stats.streak=0;updateScore();}});
+$("nextBtn").addEventListener("click",()=>{if(!finished&&(revealed||attempts>0)){stats.done++;stats.streak=0;updateScore();}newQ();const a=$("a0");if(a)a.focus({preventScroll:true});});
+if(window.matchMedia){const mq=matchMedia("(prefers-color-scheme: dark)");(mq.addEventListener?mq.addEventListener("change",redraw):mq.addListener(redraw))}
+new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+window.addEventListener("resize",redraw);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(redraw);
+setPressed();newQ();updateScore();
+})();
+</script>
+</body>
+</html>
